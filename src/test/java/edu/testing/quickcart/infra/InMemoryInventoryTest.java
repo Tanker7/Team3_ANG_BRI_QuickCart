@@ -1,3 +1,4 @@
+
 package edu.testing.quickcart.infra;
 
 import org.junit.jupiter.api.DisplayName;
@@ -11,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 /**
  * Unit tests for {@link InMemoryInventory}.
  *
- * Tests initial stock allocation, product availability, successful
+ * Tests stock allocation, product availability, successful
  * reservations, insufficient stock, invalid reservation quantities,
  * and multiple reservations.
  */
@@ -80,7 +81,8 @@ class InMemoryInventoryTest {
 
     /**
      * Verifies that a reservation exceeding available stock
-     * throws an exception without changing the inventory.
+     * throws an exception with the expected message and
+     * does not change the inventory.
      */
     @Test
     @DisplayName("TC_II_05 - Rejects reservations exceeding available stock")
@@ -89,17 +91,18 @@ class InMemoryInventoryTest {
                 Map.of("P1", 4)
         );
 
-        assertThrows(
+        IllegalArgumentException exception = assertThrows(
                 IllegalArgumentException.class,
                 () -> inventory.reserve("P1", 5)
         );
 
+        assertEquals("cannot reserve", exception.getMessage());
         assertEquals(4, inventory.available("P1"));
     }
 
     /**
      * Verifies that a reservation quantity of zero is rejected
-     * without changing the inventory.
+     * with the expected message and without changing the inventory.
      */
     @Test
     @DisplayName("TC_II_06 - Rejects a reservation quantity of zero")
@@ -108,17 +111,18 @@ class InMemoryInventoryTest {
                 Map.of("P1", 5)
         );
 
-        assertThrows(
+        IllegalArgumentException exception = assertThrows(
                 IllegalArgumentException.class,
                 () -> inventory.reserve("P1", 0)
         );
 
+        assertEquals("cannot reserve", exception.getMessage());
         assertEquals(5, inventory.available("P1"));
     }
 
     /**
      * Verifies that a negative reservation quantity is rejected
-     * without changing the inventory.
+     * with the expected message and without changing the inventory.
      */
     @Test
     @DisplayName("TC_II_07 - Rejects a negative reservation quantity")
@@ -127,11 +131,12 @@ class InMemoryInventoryTest {
                 Map.of("P1", 5)
         );
 
-        assertThrows(
+        IllegalArgumentException exception = assertThrows(
                 IllegalArgumentException.class,
                 () -> inventory.reserve("P1", -1)
         );
 
+        assertEquals("cannot reserve", exception.getMessage());
         assertEquals(5, inventory.available("P1"));
     }
 
