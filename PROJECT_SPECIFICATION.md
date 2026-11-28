@@ -8,7 +8,7 @@ Students should treat this specification as authoritative. If implementation and
 3. A **GOLD** customer receives an additional **10% discount** on merchandise after any bulk discounts.
 4. An active coupon is applied after bulk and GOLD discounts if discounted merchandise is at least **$50.00**. Coupon validity includes **both start and end dates**.
 5. Discounted merchandise cannot become negative.
-6. Shipping is **$8.99**, but is free when discounted merchandise is **$100.00 or more**.
+6. Shipping is **\$8.99**, but is free when discounted merchandise is **\$100.00 or more**.
 7. Tax is applied to **discounted merchandise plus shipping**. Rates: ON 13%, BC 12%, AB 5%.
 8. Tax is rounded to two decimal places using HALF_UP. The final total is merchandise + shipping + tax.
 
