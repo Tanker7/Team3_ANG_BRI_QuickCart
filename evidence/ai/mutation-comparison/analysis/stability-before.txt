@@ -1,0 +1,47 @@
+BEFORE: before/run1/report/mutations.xml
+  total=31 {KILLED=30, SURVIVED=1}; distinct killing tests=77 (of which CouponPricingAiTest: 0)
+AFTER:  before/run2/report/mutations.xml
+  total=31 {KILLED=30, SURVIVED=1}; distinct killing tests=77 (of which CouponPricingAiTest: 0)
+
+class,method,line,mutator,before_status,after_status,before_killers,after_killers,after_ai_killers,description
+infra.InMemoryInventory,<init>,10,VoidMethodCallMutator,KILLED,KILLED,16,16,0,"removed call to java/util/Map::putAll"
+infra.InMemoryInventory,available,12,PrimitiveReturnsMutator,KILLED,KILLED,16,16,0,"replaced int return with 0 for edu/testing/quickcart/infra/InMemoryInventory::available"
+infra.InMemoryInventory,reserve,16,ConditionalsBoundaryMutator,KILLED,KILLED,1,1,0,"changed conditional boundary"
+infra.InMemoryInventory,reserve,16,ConditionalsBoundaryMutator,KILLED,KILLED,3,3,0,"changed conditional boundary"
+infra.InMemoryInventory,reserve,16,NegateConditionalsMutator,KILLED,KILLED,10,10,0,"negated conditional"
+infra.InMemoryInventory,reserve,16,NegateConditionalsMutator,KILLED,KILLED,10,10,0,"negated conditional"
+infra.InMemoryInventory,reserve,17,MathMutator,KILLED,KILLED,8,8,0,"Replaced integer subtraction with addition"
+service.OrderService,placeOrder,23,ConditionalsBoundaryMutator,KILLED,KILLED,3,3,0,"changed conditional boundary"
+service.OrderService,placeOrder,23,NegateConditionalsMutator,KILLED,KILLED,12,12,0,"negated conditional"
+service.OrderService,placeOrder,24,NullReturnValsMutator,KILLED,KILLED,3,3,0,"replaced return value with null for edu/testing/quickcart/service/OrderService::placeOrder"
+service.OrderService,placeOrder,29,NegateConditionalsMutator,KILLED,KILLED,11,11,0,"negated conditional"
+service.OrderService,placeOrder,30,NullReturnValsMutator,KILLED,KILLED,3,3,0,"replaced return value with null for edu/testing/quickcart/service/OrderService::placeOrder"
+service.OrderService,placeOrder,33,VoidMethodCallMutator,KILLED,KILLED,7,7,0,"removed call to edu/testing/quickcart/service/InventoryService::reserve"
+service.OrderService,placeOrder,34,NullReturnValsMutator,KILLED,KILLED,8,8,0,"replaced return value with null for edu/testing/quickcart/service/OrderService::placeOrder"
+service.PricingService,isActive,52,BooleanTrueReturnValsMutator,KILLED,KILLED,3,3,0,"replaced boolean return with true for edu/testing/quickcart/service/PricingService::isActive"
+service.PricingService,isActive,52,NegateConditionalsMutator,KILLED,KILLED,15,15,0,"negated conditional"
+service.PricingService,isActive,52,NegateConditionalsMutator,KILLED,KILLED,16,16,0,"negated conditional"
+service.PricingService,quote,19,NegateConditionalsMutator,KILLED,KILLED,68,68,0,"negated conditional"
+service.PricingService,quote,24,ConditionalsBoundaryMutator,KILLED,KILLED,12,12,0,"changed conditional boundary"
+service.PricingService,quote,24,NegateConditionalsMutator,KILLED,KILLED,49,49,0,"negated conditional"
+service.PricingService,quote,30,NegateConditionalsMutator,KILLED,KILLED,46,46,0,"negated conditional"
+service.PricingService,quote,34,NegateConditionalsMutator,KILLED,KILLED,17,17,0,"negated conditional"
+service.PricingService,quote,34,NegateConditionalsMutator,KILLED,KILLED,61,61,0,"negated conditional"
+service.PricingService,quote,35,ConditionalsBoundaryMutator,KILLED,KILLED,2,2,0,"changed conditional boundary"
+service.PricingService,quote,35,NegateConditionalsMutator,KILLED,KILLED,16,16,0,"negated conditional"
+service.PricingService,quote,37,ConditionalsBoundaryMutator,SURVIVED,SURVIVED,0,0,0,"changed conditional boundary"
+service.PricingService,quote,37,NegateConditionalsMutator,KILLED,KILLED,14,14,0,"negated conditional"
+service.PricingService,quote,40,ConditionalsBoundaryMutator,KILLED,KILLED,2,2,0,"changed conditional boundary"
+service.PricingService,quote,40,NegateConditionalsMutator,KILLED,KILLED,23,23,0,"negated conditional"
+service.PricingService,quote,48,NullReturnValsMutator,KILLED,KILLED,63,63,0,"replaced return value with null for edu/testing/quickcart/service/PricingService::quote"
+service.PricingService,taxRateFor,56,NullReturnValsMutator,KILLED,KILLED,66,66,0,"replaced return value with null for edu/testing/quickcart/service/PricingService::taxRateFor"
+
+Matched mutants: 31 of 31 (only in before: 0, only in after: 0)
+Status changes: 0
+Not killed before, killed after: 0
+Killed after only by CouponPricingAiTest tests: 0
+
+Mutants killed by CouponPricingAiTest in AFTER (with all killing AI tests):
+
+Surviving / not killed in AFTER:
+  SURVIVED service.PricingService.quote line 37 ConditionalsBoundaryMutator: changed conditional boundary

@@ -1,0 +1,2 @@
+mvn -B clean test-compile org.pitest:pitest-maven:mutationCoverage -DoutputFormats=HTML,XML,CSV -DfullMutationMatrix=true -DexportLineCoverage=true 
+exit code: 0

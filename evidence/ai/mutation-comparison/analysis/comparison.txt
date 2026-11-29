@@ -1,0 +1,63 @@
+BEFORE: before/run1/report/mutations.xml
+  total=31 {KILLED=30, SURVIVED=1}; distinct killing tests=77 (of which CouponPricingAiTest: 0)
+AFTER:  after/run1/report/mutations.xml
+  total=31 {KILLED=30, SURVIVED=1}; distinct killing tests=92 (of which CouponPricingAiTest: 15)
+
+class,method,line,mutator,before_status,after_status,before_killers,after_killers,after_ai_killers,description
+infra.InMemoryInventory,<init>,10,VoidMethodCallMutator,KILLED,KILLED,16,16,0,"removed call to java/util/Map::putAll"
+infra.InMemoryInventory,available,12,PrimitiveReturnsMutator,KILLED,KILLED,16,16,0,"replaced int return with 0 for edu/testing/quickcart/infra/InMemoryInventory::available"
+infra.InMemoryInventory,reserve,16,ConditionalsBoundaryMutator,KILLED,KILLED,1,1,0,"changed conditional boundary"
+infra.InMemoryInventory,reserve,16,ConditionalsBoundaryMutator,KILLED,KILLED,3,3,0,"changed conditional boundary"
+infra.InMemoryInventory,reserve,16,NegateConditionalsMutator,KILLED,KILLED,10,10,0,"negated conditional"
+infra.InMemoryInventory,reserve,16,NegateConditionalsMutator,KILLED,KILLED,10,10,0,"negated conditional"
+infra.InMemoryInventory,reserve,17,MathMutator,KILLED,KILLED,8,8,0,"Replaced integer subtraction with addition"
+service.OrderService,placeOrder,23,ConditionalsBoundaryMutator,KILLED,KILLED,3,3,0,"changed conditional boundary"
+service.OrderService,placeOrder,23,NegateConditionalsMutator,KILLED,KILLED,12,12,0,"negated conditional"
+service.OrderService,placeOrder,24,NullReturnValsMutator,KILLED,KILLED,3,3,0,"replaced return value with null for edu/testing/quickcart/service/OrderService::placeOrder"
+service.OrderService,placeOrder,29,NegateConditionalsMutator,KILLED,KILLED,11,11,0,"negated conditional"
+service.OrderService,placeOrder,30,NullReturnValsMutator,KILLED,KILLED,3,3,0,"replaced return value with null for edu/testing/quickcart/service/OrderService::placeOrder"
+service.OrderService,placeOrder,33,VoidMethodCallMutator,KILLED,KILLED,7,7,0,"removed call to edu/testing/quickcart/service/InventoryService::reserve"
+service.OrderService,placeOrder,34,NullReturnValsMutator,KILLED,KILLED,8,8,0,"replaced return value with null for edu/testing/quickcart/service/OrderService::placeOrder"
+service.PricingService,isActive,52,BooleanTrueReturnValsMutator,KILLED,KILLED,3,5,2,"replaced boolean return with true for edu/testing/quickcart/service/PricingService::isActive"
+service.PricingService,isActive,52,NegateConditionalsMutator,KILLED,KILLED,15,26,11,"negated conditional"
+service.PricingService,isActive,52,NegateConditionalsMutator,KILLED,KILLED,16,27,11,"negated conditional"
+service.PricingService,quote,19,NegateConditionalsMutator,KILLED,KILLED,68,83,15,"negated conditional"
+service.PricingService,quote,24,ConditionalsBoundaryMutator,KILLED,KILLED,12,15,3,"changed conditional boundary"
+service.PricingService,quote,24,NegateConditionalsMutator,KILLED,KILLED,49,64,15,"negated conditional"
+service.PricingService,quote,30,NegateConditionalsMutator,KILLED,KILLED,46,61,15,"negated conditional"
+service.PricingService,quote,34,NegateConditionalsMutator,KILLED,KILLED,17,29,12,"negated conditional"
+service.PricingService,quote,34,NegateConditionalsMutator,KILLED,KILLED,61,71,10,"negated conditional"
+service.PricingService,quote,35,ConditionalsBoundaryMutator,KILLED,KILLED,2,4,2,"changed conditional boundary"
+service.PricingService,quote,35,NegateConditionalsMutator,KILLED,KILLED,16,29,13,"negated conditional"
+service.PricingService,quote,37,ConditionalsBoundaryMutator,SURVIVED,SURVIVED,0,0,0,"changed conditional boundary"
+service.PricingService,quote,37,NegateConditionalsMutator,KILLED,KILLED,14,24,10,"negated conditional"
+service.PricingService,quote,40,ConditionalsBoundaryMutator,KILLED,KILLED,2,3,1,"changed conditional boundary"
+service.PricingService,quote,40,NegateConditionalsMutator,KILLED,KILLED,23,38,15,"negated conditional"
+service.PricingService,quote,48,NullReturnValsMutator,KILLED,KILLED,63,78,15,"replaced return value with null for edu/testing/quickcart/service/PricingService::quote"
+service.PricingService,taxRateFor,56,NullReturnValsMutator,KILLED,KILLED,66,81,15,"replaced return value with null for edu/testing/quickcart/service/PricingService::taxRateFor"
+
+Matched mutants: 31 of 31 (only in before: 0, only in after: 0)
+Status changes: 0
+Not killed before, killed after: 0
+Killed after only by CouponPricingAiTest tests: 0
+
+Mutants killed by CouponPricingAiTest in AFTER (with all killing AI tests):
+  service.PricingService.isActive line 52 NegateConditionalsMutator: [couponNotAppliedBeforeStartDate, couponAppliesOnEndDate, couponAppliesAtExactMinimum, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, couponLargerThanMerchandiseClampsToZero, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.isActive line 52 NegateConditionalsMutator: [couponNotAppliedAfterEndDate, couponAppliesOnEndDate, couponAppliesAtExactMinimum, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, couponLargerThanMerchandiseClampsToZero, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.isActive line 52 BooleanTrueReturnValsMutator: [couponNotAppliedBeforeStartDate, couponNotAppliedAfterEndDate]
+  service.PricingService.quote line 24 ConditionalsBoundaryMutator: [bulkDiscountMakesCartIneligible, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.quote line 35 ConditionalsBoundaryMutator: [couponAppliesAtExactMinimum, couponLargerThanMerchandiseClampsToZero]
+  service.PricingService.quote line 40 ConditionalsBoundaryMutator: [couponLeavingExactlyOneHundredShipsFree]
+  service.PricingService.quote line 19 NegateConditionalsMutator: [couponNotAppliedBeforeStartDate, couponNotAppliedJustBelowMinimum, couponNotAppliedAfterEndDate, couponAppliesOnEndDate, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, bulkDiscountMakesCartIneligible, couponLargerThanMerchandiseClampsToZero, couponAppliesAtExactMinimum, goldDiscountMakesCartIneligible, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.quote line 24 NegateConditionalsMutator: [couponNotAppliedBeforeStartDate, couponNotAppliedJustBelowMinimum, couponNotAppliedAfterEndDate, couponAppliesOnEndDate, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, bulkDiscountMakesCartIneligible, couponLargerThanMerchandiseClampsToZero, couponAppliesAtExactMinimum, goldDiscountMakesCartIneligible, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.quote line 30 NegateConditionalsMutator: [couponNotAppliedBeforeStartDate, couponNotAppliedJustBelowMinimum, couponNotAppliedAfterEndDate, couponAppliesOnEndDate, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, bulkDiscountMakesCartIneligible, couponLargerThanMerchandiseClampsToZero, couponAppliesAtExactMinimum, goldDiscountMakesCartIneligible, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.quote line 34 NegateConditionalsMutator: [couponAppliesOnEndDate, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, couponLargerThanMerchandiseClampsToZero, couponAppliesAtExactMinimum, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.quote line 34 NegateConditionalsMutator: [couponNotAppliedBeforeStartDate, couponNotAppliedAfterEndDate, couponAppliesOnEndDate, couponAppliesAtExactMinimum, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, couponLargerThanMerchandiseClampsToZero, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.quote line 35 NegateConditionalsMutator: [couponNotAppliedJustBelowMinimum, couponAppliesOnEndDate, couponAppliesAtExactMinimum, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, goldDiscountMakesCartIneligible, bulkDiscountMakesCartIneligible, couponLargerThanMerchandiseClampsToZero, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.quote line 37 NegateConditionalsMutator: [couponAppliesOnEndDate, couponAppliesAtExactMinimum, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, couponLargerThanMerchandiseClampsToZero, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.quote line 40 NegateConditionalsMutator: [couponNotAppliedBeforeStartDate, couponNotAppliedJustBelowMinimum, couponNotAppliedAfterEndDate, couponAppliesOnEndDate, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, bulkDiscountMakesCartIneligible, couponLargerThanMerchandiseClampsToZero, couponAppliesAtExactMinimum, goldDiscountMakesCartIneligible, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.quote line 48 NullReturnValsMutator: [couponNotAppliedBeforeStartDate, couponNotAppliedJustBelowMinimum, couponNotAppliedAfterEndDate, couponAppliesOnEndDate, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, bulkDiscountMakesCartIneligible, couponLargerThanMerchandiseClampsToZero, couponAppliesAtExactMinimum, goldDiscountMakesCartIneligible, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+  service.PricingService.taxRateFor line 56 NullReturnValsMutator: [couponNotAppliedBeforeStartDate, couponNotAppliedJustBelowMinimum, couponNotAppliedAfterEndDate, couponAppliesOnEndDate, couponLeavingExactlyOneHundredShipsFree, couponRemovesFreeShipping, couponAppliesOnStartDate, bulkDiscountMakesCartIneligible, couponLargerThanMerchandiseClampsToZero, couponAppliesAtExactMinimum, goldDiscountMakesCartIneligible, singleDayCouponApplies, couponAppliesAfterGoldDiscount, bulkThenGoldThenCoupon, couponAppliesAfterBulkDiscount]
+
+Surviving / not killed in AFTER:
+  SURVIVED service.PricingService.quote line 37 ConditionalsBoundaryMutator: changed conditional boundary

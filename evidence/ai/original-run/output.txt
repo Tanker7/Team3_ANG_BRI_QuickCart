@@ -1,0 +1,1002 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< edu.testing:quickcart-testing-project >----------------
+[INFO] Building quickcart-testing-project 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.6.0/build-helper-maven-plugin-3.6.0.pom
+Progress (1): 1.0 kBProgress (1): 1.1 kBProgress (1): 4.0 kBProgress (1): 6.7 kBProgress (1): 8.1 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.6.0/build-helper-maven-plugin-3.6.0.pom (8.1 kB at 40 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/mojo-parent/82/mojo-parent-82.pom
+Progress (1): 715 BProgress (1): 770 BProgress (1): 2.8 kBProgress (1): 6.0 kBProgress (1): 7.2 kBProgress (1): 9.9 kBProgress (1): 12 kB Progress (1): 14 kBProgress (1): 20 kBProgress (1): 25 kBProgress (1): 27 kBProgress (1): 29 kBProgress (1): 33 kBProgress (1): 36 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/mojo-parent/82/mojo-parent-82.pom (36 kB at 1.4 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.6.0/build-helper-maven-plugin-3.6.0.jar
+Progress (1): 0.5/72 kBProgress (1): 1.9/72 kBProgress (1): 3.1/72 kBProgress (1): 4.5/72 kBProgress (1): 5.9/72 kBProgress (1): 7.3/72 kBProgress (1): 8.6/72 kBProgress (1): 10.0/72 kBProgress (1): 11/72 kB  Progress (1): 13/72 kBProgress (1): 14/72 kBProgress (1): 15/72 kBProgress (1): 17/72 kBProgress (1): 18/72 kBProgress (1): 20/72 kBProgress (1): 21/72 kBProgress (1): 22/72 kBProgress (1): 24/72 kBProgress (1): 25/72 kBProgress (1): 26/72 kBProgress (1): 28/72 kBProgress (1): 29/72 kBProgress (1): 30/72 kBProgress (1): 32/72 kBProgress (1): 33/72 kBProgress (1): 35/72 kBProgress (1): 36/72 kBProgress (1): 37/72 kBProgress (1): 39/72 kBProgress (1): 40/72 kBProgress (1): 41/72 kBProgress (1): 43/72 kBProgress (1): 47/72 kBProgress (1): 49/72 kBProgress (1): 53/72 kBProgress (1): 58/72 kBProgress (1): 62/72 kBProgress (1): 66/72 kBProgress (1): 70/72 kBProgress (1): 72 kB                      Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/mojo/build-helper-maven-plugin/3.6.0/build-helper-maven-plugin-3.6.0.jar (72 kB at 2.5 MB/s)
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ quickcart-testing-project ---
+[INFO] Deleting C:\Users\8beav\quickcart-testing\target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ quickcart-testing-project ---
+[INFO] argLine set to -javaagent:C:\\Users\\8beav\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Users\\8beav\\quickcart-testing\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ quickcart-testing-project ---
+[INFO] skip non existing resourceDirectory C:\Users\8beav\quickcart-testing\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ quickcart-testing-project ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 11 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- build-helper:3.6.0:add-test-source (add-ai-experiment-tests) @ quickcart-testing-project ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache-extras/beanshell/bsh/2.0b6/bsh-2.0b6.pom
+Progress (1): 878 BProgress (1): 2.2 kBProgress (1): 4.9 kBProgress (1): 5.0 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache-extras/beanshell/bsh/2.0b6/bsh-2.0b6.pom (5.0 kB at 217 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache-extras/beanshell/bsh/2.0b6/bsh-2.0b6.jar
+Progress (1): 3.4/389 kBProgress (1): 7.6/389 kBProgress (1): 12/389 kB Progress (1): 16/389 kBProgress (1): 20/389 kBProgress (1): 25/389 kBProgress (1): 29/389 kBProgress (1): 33/389 kBProgress (1): 37/389 kBProgress (1): 41/389 kBProgress (1): 46/389 kBProgress (1): 50/389 kBProgress (1): 54/389 kBProgress (1): 58/389 kBProgress (1): 61/389 kBProgress (1): 65/389 kBProgress (1): 69/389 kBProgress (1): 73/389 kBProgress (1): 77/389 kBProgress (1): 82/389 kBProgress (1): 86/389 kBProgress (1): 90/389 kBProgress (1): 94/389 kBProgress (1): 99/389 kBProgress (1): 103/389 kBProgress (1): 107/389 kBProgress (1): 111/389 kBProgress (1): 115/389 kBProgress (1): 120/389 kBProgress (1): 124/389 kBProgress (1): 126/389 kBProgress (1): 142/389 kBProgress (1): 159/389 kBProgress (1): 175/389 kBProgress (1): 192/389 kBProgress (1): 208/389 kBProgress (1): 224/389 kBProgress (1): 241/389 kBProgress (1): 257/389 kBProgress (1): 273/389 kBProgress (1): 279/389 kBProgress (1): 295/389 kBProgress (1): 311/389 kBProgress (1): 328/389 kBProgress (1): 344/389 kBProgress (1): 360/389 kBProgress (1): 377/389 kBProgress (1): 389 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache-extras/beanshell/bsh/2.0b6/bsh-2.0b6.jar (389 kB at 14 MB/s)
+[INFO] Test Source directory: C:\Users\8beav\quickcart-testing\evidence\ai\generated-tests\java added.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ quickcart-testing-project ---
+[INFO] skip non existing resourceDirectory C:\Users\8beav\quickcart-testing\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ quickcart-testing-project ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 11 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ quickcart-testing-project ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.testing.quickcart.service.CouponPricingAiTest
+[ERROR] Tests run: 15, Failures: 15, Errors: 0, Skipped: 0, Time elapsed: 0.089 s <<< FAILURE! -- in edu.testing.quickcart.service.CouponPricingAiTest
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesAfterBulkDiscount -- Time elapsed: 0.039 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 40.35 but was 43.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 6.41 but was 5.59 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 55.75 but was 57.58 ==> expected: <0> but was: <-1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesAfterBulkDiscount(CouponPricingAiTest.java:138)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: merchandise: expected 40.35 but was 43.00 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$0(CouponPricingAiTest.java:53)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 6.41 but was 5.59 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 55.75 but was 57.58 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponRemovesFreeShipping -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 13.52 but was 12.35 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 117.51 but was 116.34 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponRemovesFreeShipping(CouponPricingAiTest.java:184)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 13.52 but was 12.35 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 117.51 but was 116.34 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponLeavingExactlyOneHundredShipsFree -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: shipping: expected 0.00 but was 8.99 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: total: expected 113.00 but was 121.99 ==> expected: <0> but was: <-1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponLeavingExactlyOneHundredShipsFree(CouponPricingAiTest.java:192)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: shipping: expected 0.00 but was 8.99 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$1(CouponPricingAiTest.java:54)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 113.00 but was 121.99 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponLargerThanMerchandiseClampsToZero -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 1.17 but was 0.00 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 10.16 but was 8.99 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponLargerThanMerchandiseClampsToZero(CouponPricingAiTest.java:175)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 1.17 but was 0.00 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 10.16 but was 8.99 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponNotAppliedAfterEndDate -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 8.97 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 77.96 but was 76.79 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponNotAppliedAfterEndDate(CouponPricingAiTest.java:118)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 8.97 but was 7.80 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 77.96 but was 76.79 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.bulkThenGoldThenCoupon -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 75.50 but was 80.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 10.98 but was 10.40 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 95.47 but was 99.39 ==> expected: <0> but was: <-1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.bulkThenGoldThenCoupon(CouponPricingAiTest.java:165)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: merchandise: expected 75.50 but was 80.00 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$0(CouponPricingAiTest.java:53)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 10.98 but was 10.40 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 95.47 but was 99.39 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponNotAppliedBeforeStartDate -- Time elapsed: 0 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 8.97 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 77.96 but was 76.79 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponNotAppliedBeforeStartDate(CouponPricingAiTest.java:110)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 8.97 but was 7.80 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 77.96 but was 76.79 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesAfterGoldDiscount -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 7.67 but was 6.50 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 66.66 but was 65.49 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesAfterGoldDiscount(CouponPricingAiTest.java:156)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 7.67 but was 6.50 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 66.66 but was 65.49 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.singleDayCouponApplies -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 55.00 but was 60.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 8.32 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 72.31 but was 76.79 ==> expected: <0> but was: <-1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.singleDayCouponApplies(CouponPricingAiTest.java:101)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: merchandise: expected 55.00 but was 60.00 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$0(CouponPricingAiTest.java:53)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 8.32 but was 7.80 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 72.31 but was 76.79 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.goldDiscountMakesCartIneligible -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 7.60 but was 6.44 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 66.09 but was 64.93 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.goldDiscountMakesCartIneligible(CouponPricingAiTest.java:147)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 7.60 but was 6.44 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 66.09 but was 64.93 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesOnEndDate -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 55.00 but was 60.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 8.32 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 72.31 but was 76.79 ==> expected: <0> but was: <-1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesOnEndDate(CouponPricingAiTest.java:93)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: merchandise: expected 55.00 but was 60.00 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$0(CouponPricingAiTest.java:53)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 8.32 but was 7.80 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 72.31 but was 76.79 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesOnStartDate -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 55.00 but was 60.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 8.32 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 72.31 but was 76.79 ==> expected: <0> but was: <-1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesOnStartDate(CouponPricingAiTest.java:85)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: merchandise: expected 55.00 but was 60.00 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$0(CouponPricingAiTest.java:53)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 8.32 but was 7.80 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 72.31 but was 76.79 ==> expected: <0> but was: <-1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponNotAppliedJustBelowMinimum -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 7.67 but was 6.50 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 66.65 but was 65.48 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponNotAppliedJustBelowMinimum(CouponPricingAiTest.java:74)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 7.67 but was 6.50 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 66.65 but was 65.48 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesAtExactMinimum -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 6.37 but was 5.20 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 55.36 but was 54.19 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.couponAppliesAtExactMinimum(CouponPricingAiTest.java:66)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 6.37 but was 5.20 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 55.36 but was 54.19 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[ERROR] edu.testing.quickcart.service.CouponPricingAiTest.bulkDiscountMakesCartIneligible -- Time elapsed: 0.001 s <<< FAILURE!
+org.opentest4j.MultipleFailuresError: 
+Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 49.40 but was 42.00 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: tax: expected 7.59 but was 5.46 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 65.98 but was 56.45 ==> expected: <0> but was: <1>
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:80)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:44)
+	at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:38)
+	at org.junit.jupiter.api.Assertions.assertAll(Assertions.java:2944)
+	at edu.testing.quickcart.service.CouponPricingAiTest.assertQuote(CouponPricingAiTest.java:52)
+	at edu.testing.quickcart.service.CouponPricingAiTest.bulkDiscountMakesCartIneligible(CouponPricingAiTest.java:129)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	Suppressed: org.opentest4j.AssertionFailedError: merchandise: expected 49.40 but was 42.00 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$0(CouponPricingAiTest.java:53)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: tax: expected 7.59 but was 5.46 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$2(CouponPricingAiTest.java:55)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+	Suppressed: org.opentest4j.AssertionFailedError: total: expected 65.98 but was 56.45 ==> expected: <0> but was: <1>
+		at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:151)
+		at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:132)
+		at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:197)
+		at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:150)
+		at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:563)
+		at edu.testing.quickcart.service.CouponPricingAiTest.assertMoney(CouponPricingAiTest.java:47)
+		at edu.testing.quickcart.service.CouponPricingAiTest.lambda$assertQuote$3(CouponPricingAiTest.java:56)
+		at org.junit.jupiter.api.AssertAll.lambda$assertAll$0(AssertAll.java:68)
+		at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:215)
+		at java.base/java.util.Spliterators$ArraySpliterator.forEachRemaining(Spliterators.java:1024)
+		at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:570)
+		at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:560)
+		at java.base/java.util.stream.ReduceOps$ReduceOp.evaluateSequential(ReduceOps.java:921)
+		at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:265)
+		at java.base/java.util.stream.ReferencePipeline.collect(ReferencePipeline.java:727)
+		at org.junit.jupiter.api.AssertAll.assertAll(AssertAll.java:77)
+		... 8 more
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   CouponPricingAiTest.bulkDiscountMakesCartIneligible:129->assertQuote:52 Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 49.40 but was 42.00 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: tax: expected 7.59 but was 5.46 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 65.98 but was 56.45 ==> expected: <0> but was: <1>
+[ERROR]   CouponPricingAiTest.bulkThenGoldThenCoupon:165->assertQuote:52 Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 75.50 but was 80.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 10.98 but was 10.40 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 95.47 but was 99.39 ==> expected: <0> but was: <-1>
+[ERROR]   CouponPricingAiTest.couponAppliesAfterBulkDiscount:138->assertQuote:52 Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 40.35 but was 43.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 6.41 but was 5.59 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 55.75 but was 57.58 ==> expected: <0> but was: <-1>
+[ERROR]   CouponPricingAiTest.couponAppliesAfterGoldDiscount:156->assertQuote:52 Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 7.67 but was 6.50 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 66.66 but was 65.49 ==> expected: <0> but was: <1>
+[ERROR]   CouponPricingAiTest.couponAppliesAtExactMinimum:66->assertQuote:52 Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 6.37 but was 5.20 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 55.36 but was 54.19 ==> expected: <0> but was: <1>
+[ERROR]   CouponPricingAiTest.couponAppliesOnEndDate:93->assertQuote:52 Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 55.00 but was 60.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 8.32 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 72.31 but was 76.79 ==> expected: <0> but was: <-1>
+[ERROR]   CouponPricingAiTest.couponAppliesOnStartDate:85->assertQuote:52 Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 55.00 but was 60.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 8.32 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 72.31 but was 76.79 ==> expected: <0> but was: <-1>
+[ERROR]   CouponPricingAiTest.couponLargerThanMerchandiseClampsToZero:175->assertQuote:52 Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 1.17 but was 0.00 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 10.16 but was 8.99 ==> expected: <0> but was: <1>
+[ERROR]   CouponPricingAiTest.couponLeavingExactlyOneHundredShipsFree:192->assertQuote:52 Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: shipping: expected 0.00 but was 8.99 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: total: expected 113.00 but was 121.99 ==> expected: <0> but was: <-1>
+[ERROR]   CouponPricingAiTest.couponNotAppliedAfterEndDate:118->assertQuote:52 Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 8.97 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 77.96 but was 76.79 ==> expected: <0> but was: <1>
+[ERROR]   CouponPricingAiTest.couponNotAppliedBeforeStartDate:110->assertQuote:52 Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 8.97 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 77.96 but was 76.79 ==> expected: <0> but was: <1>
+[ERROR]   CouponPricingAiTest.couponNotAppliedJustBelowMinimum:74->assertQuote:52 Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 7.67 but was 6.50 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 66.65 but was 65.48 ==> expected: <0> but was: <1>
+[ERROR]   CouponPricingAiTest.couponRemovesFreeShipping:184->assertQuote:52 Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 13.52 but was 12.35 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 117.51 but was 116.34 ==> expected: <0> but was: <1>
+[ERROR]   CouponPricingAiTest.goldDiscountMakesCartIneligible:147->assertQuote:52 Multiple Failures (2 failures)
+	org.opentest4j.AssertionFailedError: tax: expected 7.60 but was 6.44 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 66.09 but was 64.93 ==> expected: <0> but was: <1>
+[ERROR]   CouponPricingAiTest.singleDayCouponApplies:101->assertQuote:52 Multiple Failures (3 failures)
+	org.opentest4j.AssertionFailedError: merchandise: expected 55.00 but was 60.00 ==> expected: <0> but was: <-1>
+	org.opentest4j.AssertionFailedError: tax: expected 8.32 but was 7.80 ==> expected: <0> but was: <1>
+	org.opentest4j.AssertionFailedError: total: expected 72.31 but was 76.79 ==> expected: <0> but was: <-1>
+[INFO] 
+[ERROR] Tests run: 15, Failures: 15, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.568 s
+[INFO] Finished at: 2026-11-29T14:11:47-05:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.5.2:test (default-test) on project quickcart-testing-project: There are test failures.
+[ERROR] 
+[ERROR] See C:\Users\8beav\quickcart-testing\target\surefire-reports for the individual test results.
+[ERROR] See dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

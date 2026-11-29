@@ -1,0 +1,46 @@
+CouponPricingAiTest.bulkDiscountMakesCartIneligible:129->assertQuote:52 Multiple Failures (3 failures)
+CouponPricingAiTest.bulkThenGoldThenCoupon:165->assertQuote:52 Multiple Failures (3 failures)
+CouponPricingAiTest.couponAppliesAfterBulkDiscount:138->assertQuote:52 Multiple Failures (3 failures)
+CouponPricingAiTest.couponAppliesAfterGoldDiscount:156->assertQuote:52 Multiple Failures (2 failures)
+CouponPricingAiTest.couponAppliesAtExactMinimum:66->assertQuote:52 Multiple Failures (2 failures)
+CouponPricingAiTest.couponAppliesOnEndDate:93->assertQuote:52 Multiple Failures (3 failures)
+CouponPricingAiTest.couponAppliesOnStartDate:85->assertQuote:52 Multiple Failures (3 failures)
+CouponPricingAiTest.couponLargerThanMerchandiseClampsToZero:175->assertQuote:52 Multiple Failures (2 failures)
+CouponPricingAiTest.couponLeavingExactlyOneHundredShipsFree:192->assertQuote:52 Multiple Failures (2 failures)
+CouponPricingAiTest.couponNotAppliedAfterEndDate:118->assertQuote:52 Multiple Failures (2 failures)
+CouponPricingAiTest.couponNotAppliedBeforeStartDate:110->assertQuote:52 Multiple Failures (2 failures)
+CouponPricingAiTest.couponNotAppliedJustBelowMinimum:74->assertQuote:52 Multiple Failures (2 failures)
+CouponPricingAiTest.couponRemovesFreeShipping:184->assertQuote:52 Multiple Failures (2 failures)
+CouponPricingAiTest.goldDiscountMakesCartIneligible:147->assertQuote:52 Multiple Failures (2 failures)
+CouponPricingAiTest.singleDayCouponApplies:101->assertQuote:52 Multiple Failures (3 failures)
+OrderServiceIntegrationTest.shouldAcceptOrderWithExactAvailableStock:235 Multiple Failures (4 failures)
+OrderServiceIntegrationTest.shouldCompleteSuccessfulOrder:143 Multiple Failures (3 failures)
+OrderServiceIntegrationTest.shouldLeaveInventoryUnchangedWhenPaymentIsDeclined:175 Multiple Failures (2 failures)
+OrderServiceIntegrationTest.shouldProcessMultipleItemsWithCorrectPricingAndInventory:265 Multiple Failures (2 failures)
+OrderServiceIntegrationTest.shouldProcessOrderWithCombinedDiscountsAndInventory:296 Multiple Failures (4 failures)
+OrderServicePropertyTest.declinedPaymentNeverChangesInventory:57 status for stock {P1=1} ==> expected: <PAYMENT_DECLINED> but was: <OUT_OF_STOCK>
+OrderServiceTest.shouldAcceptOrderWithExactAvailableStock:240 Multiple Failures (5 failures)
+OrderServiceTest.shouldAuthorizeCorrectCustomerAndQuotedAmount:325 Multiple Failures (1 failure)
+OrderServiceTest.shouldAuthorizePaymentBeforeReservingInventory:389 Multiple Failures (1 failure)
+OrderServiceTest.shouldNotReserveInventoryWhenPaymentIsDeclined:351 Multiple Failures (3 failures)
+PricingServicePropertyTest.albertaTaxIsFivePercent:154->assertTaxForProvince:331->assertMoney:394 AB tax for [Line[unitPrice=0.01, quantity=1]]: expected 0.45 but was 0.00 ==> expected: <0> but was: <1>
+PricingServicePropertyTest.britishColumbiaTaxIsTwelvePercent:148->assertTaxForProvince:331->assertMoney:394 BC tax for [Line[unitPrice=0.01, quantity=1]]: expected 1.08 but was 0.00 ==> expected: <0> but was: <1>
+PricingServicePropertyTest.bulkDiscountAppliesAtQuantityTenOrMore:93->assertMoney:394 merchandise for Line[unitPrice=0.02, quantity=10]: expected 0.19 but was 0.20 ==> expected: <0> but was: <-1>
+PricingServicePropertyTest.couponStartAndEndDatesAreInclusive:170->assertMoney:394 merchandise on 2026-01-01 for CouponCase[line=Line[unitPrice=50.00, quantity=1], tier=STANDARD, coupon=Coupon[code=SAVE, amountOff=0.01, startDate=2026-01-01, endDate=2026-01-01]]: expected 49.99 but was 50.00 ==> expected: <0> but was: <-1>
+PricingServicePropertyTest.goldDiscountAppliesAfterBulkDiscount:116->assertMoney:394 GOLD merchandise for [Line[unitPrice=0.02, quantity=10]]: expected 0.17 but was 0.18 ==> expected: <0> but was: <-1>
+PricingServicePropertyTest.merchandiseOfOneHundredOrMoreShipsFree:125->assertMoney:394 shipping for Line[unitPrice=50.00, quantity=2] (expected merchandise 100.00): expected 0 but was 8.99 ==> expected: <0> but was: <-1>
+PricingServicePropertyTest.ontarioTaxIsThirteenPercent:142->assertTaxForProvince:331->assertMoney:394 ON tax for [Line[unitPrice=0.01, quantity=1]]: expected 1.17 but was 0.00 ==> expected: <0> but was: <1>
+PricingServicePropertyTest.taxIncludesShipping:190->assertMoney:394 ON tax on merchandise 0.01 + shipping 8.99 (merchandise-only tax would be 0.00): expected 1.17 but was 0.00 ==> expected: <0> but was: <1>
+PricingServiceTest.shouldApplyBulkBeforeGoldDiscount:213 expected: <85.50> but was: <90.00>
+PricingServiceTest.shouldApplyBulkDiscountAtCorrectQuantity:141 expected: <95.00> but was: <100.00>
+PricingServiceTest.shouldApplyCouponOnlyWithinValidityDates:341 expected: <55.00> but was: <60.00>
+PricingServiceTest.shouldApplyCouponOnlyWithinValidityDates:341 expected: <55.00> but was: <60.00>
+PricingServiceTest.shouldApplyDiscountsInCorrectOrder:354 expected: <80.50> but was: <85.00>
+PricingServiceTest.shouldApplyFreeShippingAtCorrectThreshold:430 expected: <0.00> but was: <8.99>
+PricingServiceTest.shouldCalculateCombinedCouponShippingAndTax:489 Multiple Failures (2 failures)
+PricingServiceTest.shouldCalculateCompleteOrderQuote:471 Multiple Failures (2 failures)
+PricingServiceTest.shouldCalculateProvincialTaxIncludingShipping:448 Multiple Failures (1 failure)
+PricingServiceTest.shouldCalculateProvincialTaxIncludingShipping:448 Multiple Failures (1 failure)
+PricingServiceTest.shouldCalculateProvincialTaxIncludingShipping:448 Multiple Failures (1 failure)
+PricingServiceTest.shouldDistinguishCombinedAndSeparateQuantities:180 Multiple Failures (1 failure)
+PricingServiceTest.shouldRoundTaxHalfUp:461 expected: <1.01> but was: <0.56>

@@ -1,0 +1,2 @@
+mvn -B clean test
+exit code: 0

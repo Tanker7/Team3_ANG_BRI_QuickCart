@@ -85,4 +85,46 @@
       </plugin>
     </plugins>
   </build>
+  <profiles>
+    <!-- Opt-in AI testing experiment (see evidence/ai/README.md); inactive unless -Pai-experiment is given.
+         Adds evidence/ai/generated-tests/java as a test source and writes the JaCoCo report under
+         evidence/ai so the committed evidence/coverage report is not overwritten. -->
+    <profile>
+      <id>ai-experiment</id>
+      <properties>
+        <ai.coverage.dir>${project.basedir}/evidence/ai/after/coverage</ai.coverage.dir>
+      </properties>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>org.codehaus.mojo</groupId>
+            <artifactId>build-helper-maven-plugin</artifactId>
+            <version>3.6.0</version>
+            <executions>
+              <execution>
+                <id>add-ai-experiment-tests</id>
+                <phase>generate-test-sources</phase>
+                <goals>
+                  <goal>add-test-source</goal>
+                </goals>
+                <configuration>
+                  <sources>
+                    <source>${project.basedir}/evidence/ai/generated-tests/java</source>
+                  </sources>
+                </configuration>
+              </execution>
+            </executions>
+          </plugin>
+          <plugin>
+            <groupId>org.jacoco</groupId>
+            <artifactId>jacoco-maven-plugin</artifactId>
+            <version>${jacoco.version}</version>
+            <configuration>
+              <outputDirectory>${ai.coverage.dir}</outputDirectory>
+            </configuration>
+          </plugin>
+        </plugins>
+      </build>
+    </profile>
+  </profiles>
 </project>

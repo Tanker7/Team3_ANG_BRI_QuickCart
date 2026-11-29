@@ -1,0 +1,19 @@
+# Baseline repository state
+
+Recorded: 2026-11-29T14:05:34-05:00
+
+$ git rev-parse HEAD
+1ca7509e2e0e5d3c15eea226535d4733247631a6
+$ git branch --show-current
+angelina
+$ git log -1 --format="%H %ad %an %s" --date=iso
+1ca7509e2e0e5d3c15eea226535d4733247631a6 2026-11-28 20:37:18 -0500 Angelina De Santis Make PIT output to evidence/mutation and run PIT to get mutation coverage report
+$ git status --short (before creating evidence/ai)
+?? src/test/java/edu/testing/quickcart/infra/InMemoryInventoryPropertyTest.java
+?? src/test/java/edu/testing/quickcart/service/OrderServicePropertyTest.java
+?? src/test/java/edu/testing/quickcart/service/PricingServicePropertyTest.java
+
+$ git status --porcelain=v1 --untracked-files=all
+?? src/test/java/edu/testing/quickcart/infra/InMemoryInventoryPropertyTest.java
+?? src/test/java/edu/testing/quickcart/service/OrderServicePropertyTest.java
+?? src/test/java/edu/testing/quickcart/service/PricingServicePropertyTest.java

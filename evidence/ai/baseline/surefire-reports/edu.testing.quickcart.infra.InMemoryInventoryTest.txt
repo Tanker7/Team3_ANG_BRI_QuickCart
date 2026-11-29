@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: edu.testing.quickcart.infra.InMemoryInventoryTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.050 s -- in edu.testing.quickcart.infra.InMemoryInventoryTest

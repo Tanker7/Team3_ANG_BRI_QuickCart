@@ -1,0 +1,20 @@
+PIT configuration for the BEFORE run (identical for BEFORE and AFTER except the test sources)
+
+Production code      : temporarily corrected copy (../corrected-services.patch applied to commit 1ca7509)
+Maven profile        : (none)
+Test sources         : src/test/java
+Tests                : 104 tests in 10 classes (baseline suite)
+pitest-maven         : 1.17.3, pitest-junit5-plugin 1.2.2
+targetClasses        : edu.testing.quickcart.*   (pom.xml)
+targetTests          : edu.testing.quickcart.*   (pom.xml)
+mutators             : PIT default group (not set in pom.xml); mutators that produced mutants:
+                       ConditionalsBoundary, NegateConditionals, Math, VoidMethodCall,
+                       PrimitiveReturns, NullReturnVals, BooleanTrueReturnVals
+threads              : 2   (pom.xml)
+timestampedReports   : false   (pom.xml)
+reportsDirectory     : <corrected copy>/evidence/mutation (pom.xml); copied to run*/report after each run
+command-line options : -DoutputFormats=HTML,XML,CSV -DfullMutationMatrix=true -DexportLineCoverage=true
+timeouts, JVM args   : PIT defaults
+jqwik                : random seeds (jqwik 1.9.2 has no global fixed-seed setting); .jqwik-database
+                       reset to its committed state (git checkout -- .jqwik-database) before each run
+Effective POM        : effective-pom.xml (mvn help:effective-pom )

@@ -1,0 +1,2 @@
+mvn -B clean test -Pai-experiment -Dai.coverage.dir=/c/Users/8beav/AppData/Local/Temp/claude/f420dc247a89b45d/4518693e-af4f-4485-af0c-3b9c07bf0829/scratchpad/qc-corrected/target/ai-coverage
+exit code: 0
