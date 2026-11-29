@@ -15,24 +15,28 @@ public class OrderService {
 <span class="fc" id="L15">        this.payment = Objects.requireNonNull(payment);</span>
 <span class="fc" id="L16">    }</span>
 
+
     public OrderResult placeOrder(String customerId, List&lt;CartItem&gt; items, CustomerTier tier,
                                   Coupon coupon, String province, LocalDate date) {
-<span class="fc" id="L20">        OrderQuote quote = pricing.quote(items, tier, coupon, province, date);</span>
+<span class="fc" id="L21">        OrderQuote quote = pricing.quote(items, tier, coupon, province, date);</span>
 
-<span class="fc bfc" id="L22" title="All 2 branches covered.">        for (CartItem item : items) {</span>
-<span class="fc bfc" id="L23" title="All 2 branches covered.">            if (inventory.available(item.product().id()) &lt;= item.quantity()) { // seeded exact-stock defect</span>
-<span class="fc" id="L24">                return new OrderResult(OrderResult.Status.OUT_OF_STOCK, quote, &quot;Insufficient stock&quot;);</span>
+<span class="fc bfc" id="L23" title="All 2 branches covered.">        for (CartItem item : items) {</span>
+<span class="fc bfc" id="L24" title="All 2 branches covered.">            if (inventory.available(item.product().id()) &lt; item.quantity()) {</span>
+<span class="fc" id="L25">                return new OrderResult(OrderResult.Status.OUT_OF_STOCK, quote, &quot;Insufficient stock&quot;);</span>
             }
-<span class="fc" id="L26">        }</span>
+<span class="fc" id="L27">        }</span>
 
-        // seeded transactional-order defect: inventory should not change until payment succeeds
-<span class="fc bfc" id="L29" title="All 2 branches covered.">        for (CartItem item : items) inventory.reserve(item.product().id(), item.quantity());</span>
-
-<span class="fc" id="L31">        boolean approved = payment.authorize(customerId, quote.total());</span>
-<span class="fc bfc" id="L32" title="All 2 branches covered.">        if (!approved) {</span>
-<span class="fc" id="L33">            return new OrderResult(OrderResult.Status.PAYMENT_DECLINED, quote, &quot;Payment declined&quot;);</span>
+<span class="fc" id="L29">        boolean approved = payment.authorize(customerId, quote.total());</span>
+<span class="fc bfc" id="L30" title="All 2 branches covered.">        if (!approved) {</span>
+<span class="fc" id="L31">            return new OrderResult(OrderResult.Status.PAYMENT_DECLINED, quote, &quot;Payment declined&quot;);</span>
         }
-<span class="fc" id="L35">        return new OrderResult(OrderResult.Status.ACCEPTED, quote, &quot;Accepted&quot;);</span>
+
+<span class="fc bfc" id="L34" title="All 2 branches covered.">        for (CartItem item : items) {</span>
+<span class="fc" id="L35">            inventory.reserve(item.product().id(), item.quantity());</span>
+<span class="fc" id="L36">        }</span>
+
+<span class="fc" id="L38">        return new OrderResult(OrderResult.Status.ACCEPTED, quote, &quot;Accepted&quot;);</span>
     }
+
 }
 </pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.12.202403310830</span></div></body></html>

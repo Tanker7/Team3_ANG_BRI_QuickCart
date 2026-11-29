@@ -21,7 +21,7 @@ import java.util.*;
 <span class="fc" id="L21">        BigDecimal merchandise = BigDecimal.ZERO;</span>
 <span class="fc bfc" id="L22" title="All 2 branches covered.">        for (CartItem item : items) {</span>
 <span class="fc" id="L23">            BigDecimal line = item.product().unitPrice().multiply(BigDecimal.valueOf(item.quantity()));</span>
-<span class="fc bfc" id="L24" title="All 2 branches covered.">            if (item.quantity() &gt; 10) { // seeded boundary defect</span>
+<span class="fc bfc" id="L24" title="All 2 branches covered.">            if (item.quantity() &gt;= 10) {</span>
 <span class="fc" id="L25">                line = line.multiply(BigDecimal.ONE.subtract(BULK_RATE));</span>
             }
 <span class="fc" id="L27">            merchandise = merchandise.add(line);</span>
@@ -37,27 +37,28 @@ import java.util.*;
 <span class="fc bfc" id="L37" title="All 2 branches covered.">            if (merchandise.signum() &lt; 0) merchandise = BigDecimal.ZERO;</span>
         }
 
-<span class="fc bfc" id="L40" title="All 2 branches covered.">        BigDecimal shipping = merchandise.compareTo(FREE_SHIPPING_THRESHOLD) &gt; 0</span>
-<span class="fc" id="L41">                ? BigDecimal.ZERO : SHIPPING; // seeded threshold defect</span>
+<span class="fc bfc" id="L40" title="All 2 branches covered.">        BigDecimal shipping = merchandise.compareTo(FREE_SHIPPING_THRESHOLD) &gt;= 0</span>
+<span class="fc" id="L41">                ? BigDecimal.ZERO : SHIPPING;</span>
 
 <span class="fc" id="L43">        BigDecimal taxRate = taxRateFor(province);</span>
-<span class="fc" id="L44">        BigDecimal tax = merchandise.multiply(taxRate).setScale(2, RoundingMode.HALF_UP); // seeded tax-base defect</span>
-<span class="fc" id="L45">        merchandise = merchandise.setScale(2, RoundingMode.HALF_UP);</span>
-<span class="fc" id="L46">        shipping = shipping.setScale(2, RoundingMode.HALF_UP);</span>
-<span class="fc" id="L47">        BigDecimal total = merchandise.add(shipping).add(tax).setScale(2, RoundingMode.HALF_UP);</span>
-<span class="fc" id="L48">        return new OrderQuote(merchandise, shipping, tax, total);</span>
+<span class="fc" id="L44">        BigDecimal tax = merchandise.add(shipping)</span>
+<span class="fc" id="L45">                .multiply(taxRate)</span>
+<span class="fc" id="L46">                .setScale(2, RoundingMode.HALF_UP);        merchandise = merchandise.setScale(2, RoundingMode.HALF_UP);</span>
+<span class="fc" id="L47">        shipping = shipping.setScale(2, RoundingMode.HALF_UP);</span>
+<span class="fc" id="L48">        BigDecimal total = merchandise.add(shipping).add(tax).setScale(2, RoundingMode.HALF_UP);</span>
+<span class="fc" id="L49">        return new OrderQuote(merchandise, shipping, tax, total);</span>
     }
 
     private boolean isActive(Coupon c, LocalDate d) {
-<span class="fc bfc" id="L52" title="All 4 branches covered.">        return d.isAfter(c.startDate()) &amp;&amp; d.isBefore(c.endDate()); // seeded inclusivity defect</span>
+<span class="fc bfc" id="L53" title="All 4 branches covered.">        return !d.isBefore(c.startDate()) &amp;&amp; !d.isAfter(c.endDate());</span>
     }
 
     private BigDecimal taxRateFor(String province) {
-<span class="fc bfc" id="L56" title="All 4 branches covered.">        return switch (province.toUpperCase(Locale.ROOT)) {</span>
-<span class="fc" id="L57">            case &quot;ON&quot; -&gt; new BigDecimal(&quot;0.13&quot;);</span>
-<span class="fc" id="L58">            case &quot;BC&quot; -&gt; new BigDecimal(&quot;0.12&quot;);</span>
-<span class="fc" id="L59">            case &quot;AB&quot; -&gt; new BigDecimal(&quot;0.05&quot;);</span>
-<span class="fc" id="L60">            default -&gt; throw new IllegalArgumentException(&quot;unsupported province: &quot; + province);</span>
+<span class="fc bfc" id="L57" title="All 4 branches covered.">        return switch (province.toUpperCase(Locale.ROOT)) {</span>
+<span class="fc" id="L58">            case &quot;ON&quot; -&gt; new BigDecimal(&quot;0.13&quot;);</span>
+<span class="fc" id="L59">            case &quot;BC&quot; -&gt; new BigDecimal(&quot;0.12&quot;);</span>
+<span class="fc" id="L60">            case &quot;AB&quot; -&gt; new BigDecimal(&quot;0.05&quot;);</span>
+<span class="fc" id="L61">            default -&gt; throw new IllegalArgumentException(&quot;unsupported province: &quot; + province);</span>
         };
     }
 }
