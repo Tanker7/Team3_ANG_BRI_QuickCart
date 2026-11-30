@@ -1,0 +1,2 @@
+mvn clean test-compile org.pitest:pitest-maven:mutationCoverage
+exit code: 1

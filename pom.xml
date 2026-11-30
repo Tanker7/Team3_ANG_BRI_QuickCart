@@ -30,23 +30,101 @@
         <groupId>org.apache.maven.plugins</groupId><artifactId>maven-surefire-plugin</artifactId><version>3.5.2</version>
       </plugin>
       <plugin>
-        <groupId>org.jacoco</groupId><artifactId>jacoco-maven-plugin</artifactId><version>${jacoco.version}</version>
+        <groupId>org.jacoco</groupId>
+        <artifactId>jacoco-maven-plugin</artifactId>
+        <version>${jacoco.version}</version>
+
+        <configuration>
+          <outputDirectory>${project.basedir}/evidence/coverage</outputDirectory>
+        </configuration>
+
         <executions>
-          <execution><goals><goal>prepare-agent</goal></goals></execution>
-          <execution><id>report</id><phase>test</phase><goals><goal>report</goal></goals></execution>
+          <execution>
+            <goals>
+              <goal>prepare-agent</goal>
+            </goals>
+          </execution>
+
+          <execution>
+            <id>report</id>
+            <phase>test</phase>
+            <goals>
+              <goal>report</goal>
+            </goals>
+          </execution>
         </executions>
       </plugin>
       <plugin>
-        <groupId>org.pitest</groupId><artifactId>pitest-maven</artifactId><version>${pitest.version}</version>
+        <groupId>org.pitest</groupId>
+        <artifactId>pitest-maven</artifactId>
+        <version>${pitest.version}</version>
+
         <dependencies>
-          <dependency><groupId>org.pitest</groupId><artifactId>pitest-junit5-plugin</artifactId><version>1.2.1</version></dependency>
+          <dependency>
+            <groupId>org.pitest</groupId>
+            <artifactId>pitest-junit5-plugin</artifactId>
+            <version>1.2.2</version>
+          </dependency>
         </dependencies>
+
         <configuration>
-          <targetClasses><param>edu.testing.quickcart.*</param></targetClasses>
-          <targetTests><param>edu.testing.quickcart.*</param></targetTests>
+          <targetClasses>
+            <param>edu.testing.quickcart.*</param>
+          </targetClasses>
+
+          <targetTests>
+            <param>edu.testing.quickcart.*</param>
+          </targetTests>
+
           <threads>2</threads>
+
+          <reportsDirectory>${project.basedir}/evidence/mutation</reportsDirectory>
+
+          <timestampedReports>false</timestampedReports>
         </configuration>
       </plugin>
     </plugins>
   </build>
+  <profiles>
+    <!-- Opt-in AI testing experiment (see evidence/ai/README.md); inactive unless -Pai-experiment is given.
+         Adds evidence/ai/generated-tests/java as a test source and writes the JaCoCo report under
+         evidence/ai so the committed evidence/coverage report is not overwritten. -->
+    <profile>
+      <id>ai-experiment</id>
+      <properties>
+        <ai.coverage.dir>${project.basedir}/evidence/ai/after/coverage</ai.coverage.dir>
+      </properties>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>org.codehaus.mojo</groupId>
+            <artifactId>build-helper-maven-plugin</artifactId>
+            <version>3.6.0</version>
+            <executions>
+              <execution>
+                <id>add-ai-experiment-tests</id>
+                <phase>generate-test-sources</phase>
+                <goals>
+                  <goal>add-test-source</goal>
+                </goals>
+                <configuration>
+                  <sources>
+                    <source>${project.basedir}/evidence/ai/generated-tests/java</source>
+                  </sources>
+                </configuration>
+              </execution>
+            </executions>
+          </plugin>
+          <plugin>
+            <groupId>org.jacoco</groupId>
+            <artifactId>jacoco-maven-plugin</artifactId>
+            <version>${jacoco.version}</version>
+            <configuration>
+              <outputDirectory>${ai.coverage.dir}</outputDirectory>
+            </configuration>
+          </plugin>
+        </plugins>
+      </build>
+    </profile>
+  </profiles>
 </project>

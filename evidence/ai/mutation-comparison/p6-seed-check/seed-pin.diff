@@ -1,0 +1,11 @@
+--- src/test/java/edu/testing/quickcart/service/PricingServicePropertyTest.java
++++ src/test/java/edu/testing/quickcart/service/PricingServicePropertyTest.java
+@@ -128,7 +128,7 @@
+ 
+     // Property 6: discounted merchandise below $100.00 pays $8.99 shipping.
+     // Matters because the threshold must use merchandise after bulk discounts.
+-    @Property(tries = 100)
++    @Property(tries = 100, seed = "<SEED>")
+     void merchandiseBelowOneHundredPaysStandardShipping(@ForAll("lineBelowFreeShipping") Line line) {
+         OrderQuote quote = pricing.quote(cart(List.of(line)), CustomerTier.STANDARD, null, "ON", ORDER_DATE);
+ 

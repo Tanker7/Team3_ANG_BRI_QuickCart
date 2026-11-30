@@ -1,0 +1,167 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< edu.testing:quickcart-testing-project >----------------
+[INFO] Building quickcart-testing-project 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ quickcart-testing-project ---
+[INFO] Deleting C:\Users\8beav\quickcart-testing\target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ quickcart-testing-project ---
+[INFO] argLine set to -javaagent:C:\\Users\\8beav\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Users\\8beav\\quickcart-testing\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ quickcart-testing-project ---
+[INFO] skip non existing resourceDirectory C:\Users\8beav\quickcart-testing\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ quickcart-testing-project ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 11 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ quickcart-testing-project ---
+[INFO] skip non existing resourceDirectory C:\Users\8beav\quickcart-testing\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ quickcart-testing-project ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 10 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- pitest:1.17.3:mutationCoverage (default-cli) @ quickcart-testing-project ---
+[INFO] Root dir is : C:\Users\8beav\quickcart-testing
+[INFO] Found plugin : Default csv report plugin
+[INFO] Found plugin : Default xml report plugin
+[INFO] Found plugin : Default html report plugin
+[INFO] Found plugin : Static initializer code detector plugin
+[INFO] Found plugin : Excluded annotations plugin
+[INFO] Found plugin : Try with resources filter
+[INFO] Found plugin : Inlined finally block filter plugin
+[INFO] Found plugin : Implicit null check filter
+[INFO] Found plugin : Method reference null check filter
+[INFO] Found plugin : For each loop filter
+[INFO] Found plugin : Enum junk filter
+[INFO] Found plugin : Record junk mutation filter
+[INFO] Found plugin : String switch filter
+[INFO] Found plugin : Assertions filter
+[INFO] Found plugin : Enum switch filter
+[INFO] Found plugin : Logging calls filter
+[INFO] Found plugin : Infinite for loop filter
+[INFO] Found plugin : Long running iterator loop filter
+[INFO] Found plugin : For loop counter filter
+[INFO] Found plugin : Kotlin junk mutations filter
+[INFO] Found plugin : Groovy junk mutations filter
+[INFO] Found plugin : Max mutations per class limit
+[INFO] Found plugin : Equals shortcut equivalent mutant filter
+[INFO] Found plugin : Trivial return vals equivalence filter
+[INFO] Found plugin : Filters mutants with line number <= 1
+[INFO] Found plugin : Division by one equivalent mutant filter
+[INFO] Found plugin : Lombok junk mutations filter
+[INFO] Found plugin : Filter mutations to defensive wrappers such as unmodifiableCollection on return or field write
+[INFO] Found plugin : Mutant export plugin
+[INFO] Found plugin : Auto add java.awt.headless=true to keep keyboard focus on Mac OS
+[INFO] Found plugin : Auto set number of threads based on machine
+[INFO] Found plugin : Automatically add -ea to launch args to enable assertions
+[INFO] Found plugin : Default build verifier
+[INFO] Found plugin : Detect missing JUnit5 plugin
+[INFO] Found plugin : Detect missing TestNG plugin
+[INFO] Found plugin : Detect missing kotlin plugin
+[INFO] Found plugin : Detect missing spring plugin
+[INFO] Found plugin : Default coverage exporter
+[INFO] Found shared classpath plugin : Default mutation engine
+[INFO] Found shared classpath plugin : JUnit 5 test framework support
+[INFO] Found shared classpath plugin : JUnit plugin
+[INFO] Found shared classpath plugin : Support for mocking frameworks using javassist
+[INFO] Found shared classpath plugin : Reset environment for javassist
+[INFO] Available mutators : EXPERIMENTAL_ARGUMENT_PROPAGATION,FALSE_RETURNS,TRUE_RETURNS,CONDITIONALS_BOUNDARY,CONSTRUCTOR_CALLS,EMPTY_RETURNS,INCREMENTS,INLINE_CONSTS,INVERT_NEGS,MATH,NEGATE_CONDITIONALS,NON_VOID_METHOD_CALLS,NULL_RETURNS,PRIMITIVE_RETURNS,REMOVE_CONDITIONALS_EQUAL_IF,REMOVE_CONDITIONALS_EQUAL_ELSE,REMOVE_CONDITIONALS_ORDER_IF,REMOVE_CONDITIONALS_ORDER_ELSE,VOID_METHOD_CALLS,EXPERIMENTAL_BIG_DECIMAL,EXPERIMENTAL_BIG_INTEGER,EXPERIMENTAL_MEMBER_VARIABLE,EXPERIMENTAL_NAKED_RECEIVER,REMOVE_INCREMENTS,EXPERIMENTAL_SWITCH
+[INFO] Adding org.pitest:pitest-junit5-plugin to SUT classpath
+[INFO] Adding org.pitest:pitest to SUT classpath
+[INFO] Auto adding org.junit.platform:junit-platform-launcher:jar:1.11.4 < central (https://repo.maven.apache.org/maven2, default, releases) to classpath.
+[INFO] Mutating from C:\Users\8beav\quickcart-testing\target\classes
+[INFO] Replacing properties in argLine -javaagent:C:\\Users\\8beav\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Users\\8beav\\quickcart-testing\\target\\jacoco.exec
+2:06:36?p.m. PIT >> INFO : Verbose logging is disabled. If you encounter a problem, please enable it before reporting an issue.
+2:06:36?p.m. PIT >> INFO : Created 10 mutation test units in pre scan
+2:06:36?p.m. PIT >> INFO : Sending 29 test classes to minion
+2:06:36?p.m. PIT >> INFO : Sent tests to minion
+/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|2:06:36?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldCompleteSuccessfulOrder()]] did not pass without mutation.
+/2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldLeaveInventoryUnchangedWhenPaymentIsDeclined()]] did not pass without mutation.
+-2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldAcceptOrderWithExactAvailableStock()]] did not pass without mutation.
+\|2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldProcessMultipleItemsWithCorrectPricingAndInventory()]] did not pass without mutation.
+/2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldProcessOrderWithCombinedDiscountsAndInventory()]] did not pass without mutation.
+-2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.OrderServicePropertyTest]/[property:declinedPaymentNeverChangesInventory(java.util.List)]] did not pass without mutation.
+\2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceTest]/[method:shouldNotReserveInventoryWhenPaymentIsDeclined()]] did not pass without mutation.
+|2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceTest]/[method:shouldAuthorizePaymentBeforeReservingInventory()]] did not pass without mutation.
+/2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceTest]/[method:shouldAcceptOrderWithExactAvailableStock()]] did not pass without mutation.
+-2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.OrderServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceTest]/[method:shouldAuthorizeCorrectCustomerAndQuotedAmount()]] did not pass without mutation.
+\|/-\2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:ontarioTaxIsThirteenPercent(java.util.List)]] did not pass without mutation.
+|/2:06:37?p.m. PIT >> INFO : MINION : Nov 29, 2026 2:06:37 P.M. net.jqwik.engine.properties.RandomizedShrinkablesGenerator logEdgeCasesOutnumberTriesIfApplicable
+2:06:37?p.m. PIT >> INFO : MINION : INFO: Edge case generation exceeds number of tries. Stopped after 100 generated cases.
+2:06:37?p.m. PIT >> INFO : MINION : Nov 29, 2026 2:06:37 P.M. net.jqwik.engine.properties.RandomizedShrinkablesGenerator logEdgeCasesOutnumberTriesIfApplicable
+2:06:37?p.m. PIT >> INFO : MINION : INFO: Edge case generation exceeds number of tries. Stopped after 100 generated cases.
+2:06:37?p.m. PIT >> INFO : MINION : Nov 29, 2026 2:06:37 P.M. net.jqwik.engine.properties.RandomizedShrinkablesGenerator logEdgeCasesOutnumberTriesIfApplicable
+2:06:37?p.m. PIT >> INFO : MINION : INFO: Edge case generation exceeds number of tries. Stopped after 100 generated cases.
+2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:taxIncludesShipping(java.util.List, java.lang.String)]] did not pass without mutation.
+-\2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:bulkDiscountAppliesAtQuantityTenOrMore(int, int)]] did not pass without mutation.
+|2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:albertaTaxIsFivePercent(java.util.List)]] did not pass without mutation.
+/2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:couponStartAndEndDatesAreInclusive(edu.testing.quickcart.service.PricingServicePropertyTest$CouponCase)]] did not pass without mutation.
+-2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:goldDiscountAppliesAfterBulkDiscount(java.util.List)]] did not pass without mutation.
+\2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:britishColumbiaTaxIsTwelvePercent(java.util.List)]] did not pass without mutation.
+|2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:merchandiseOfOneHundredOrMoreShipsFree(edu.testing.quickcart.service.PricingServicePropertyTest$Line)]] did not pass without mutation.
+/-\|/-\|2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldApplyBulkDiscountAtCorrectQuantity(int, java.lang.String)]/[test-template-invocation:#2]] did not pass without mutation.
+/-2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldCalculateCombinedCouponShippingAndTax()]] did not pass without mutation.
+\|/-\2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldCalculateProvincialTaxIncludingShipping(java.lang.String, java.lang.String)]/[test-template-invocation:#1]] did not pass without mutation.
+|2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldCalculateProvincialTaxIncludingShipping(java.lang.String, java.lang.String)]/[test-template-invocation:#2]] did not pass without mutation.
+/2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldCalculateProvincialTaxIncludingShipping(java.lang.String, java.lang.String)]/[test-template-invocation:#3]] did not pass without mutation.
+-\2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldApplyCouponOnlyWithinValidityDates(java.lang.String, java.lang.String)]/[test-template-invocation:#2]] did not pass without mutation.
+|/2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldApplyCouponOnlyWithinValidityDates(java.lang.String, java.lang.String)]/[test-template-invocation:#4]] did not pass without mutation.
+-\2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldRoundTaxHalfUp()]] did not pass without mutation.
+|/-\|/-\2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldApplyBulkBeforeGoldDiscount()]] did not pass without mutation.
+|/2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldCalculateCompleteOrderQuote()]] did not pass without mutation.
+-\|/2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldDistinguishCombinedAndSeparateQuantities()]] did not pass without mutation.
+-2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldApplyDiscountsInCorrectOrder()]] did not pass without mutation.
+\|2:06:37?p.m. PIT >> SEVERE : Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldApplyFreeShippingAtCorrectThreshold(java.lang.String, java.lang.String)]/[test-template-invocation:#2]] did not pass without mutation.
+/-\|2:06:37?p.m. PIT >> INFO : Calculated coverage in 1 seconds.
+2:06:37?p.m. PIT >> SEVERE : Tests failing without mutation: 
+Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldCompleteSuccessfulOrder()]]
+Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldLeaveInventoryUnchangedWhenPaymentIsDeclined()]]
+Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldAcceptOrderWithExactAvailableStock()]]
+Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldProcessMultipleItemsWithCorrectPricingAndInventory()]]
+Description [testClass=edu.testing.quickcart.service.OrderServiceIntegrationTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceIntegrationTest]/[method:shouldProcessOrderWithCombinedDiscountsAndInventory()]]
+Description [testClass=edu.testing.quickcart.service.OrderServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.OrderServicePropertyTest]/[property:declinedPaymentNeverChangesInventory(java.util.List)]]
+Description [testClass=edu.testing.quickcart.service.OrderServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceTest]/[method:shouldNotReserveInventoryWhenPaymentIsDeclined()]]
+Description [testClass=edu.testing.quickcart.service.OrderServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceTest]/[method:shouldAuthorizePaymentBeforeReservingInventory()]]
+Description [testClass=edu.testing.quickcart.service.OrderServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceTest]/[method:shouldAcceptOrderWithExactAvailableStock()]]
+Description [testClass=edu.testing.quickcart.service.OrderServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.OrderServiceTest]/[method:shouldAuthorizeCorrectCustomerAndQuotedAmount()]]
+Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:ontarioTaxIsThirteenPercent(java.util.List)]]
+Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:taxIncludesShipping(java.util.List, java.lang.String)]]
+Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:bulkDiscountAppliesAtQuantityTenOrMore(int, int)]]
+Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:albertaTaxIsFivePercent(java.util.List)]]
+Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:couponStartAndEndDatesAreInclusive(edu.testing.quickcart.service.PricingServicePropertyTest$CouponCase)]]
+Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:goldDiscountAppliesAfterBulkDiscount(java.util.List)]]
+Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:britishColumbiaTaxIsTwelvePercent(java.util.List)]]
+Description [testClass=edu.testing.quickcart.service.PricingServicePropertyTest, name=[engine:jqwik]/[class:edu.testing.quickcart.service.PricingServicePropertyTest]/[property:merchandiseOfOneHundredOrMoreShipsFree(edu.testing.quickcart.service.PricingServicePropertyTest$Line)]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldApplyBulkDiscountAtCorrectQuantity(int, java.lang.String)]/[test-template-invocation:#2]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldCalculateCombinedCouponShippingAndTax()]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldCalculateProvincialTaxIncludingShipping(java.lang.String, java.lang.String)]/[test-template-invocation:#1]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldCalculateProvincialTaxIncludingShipping(java.lang.String, java.lang.String)]/[test-template-invocation:#2]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldCalculateProvincialTaxIncludingShipping(java.lang.String, java.lang.String)]/[test-template-invocation:#3]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldApplyCouponOnlyWithinValidityDates(java.lang.String, java.lang.String)]/[test-template-invocation:#2]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldApplyCouponOnlyWithinValidityDates(java.lang.String, java.lang.String)]/[test-template-invocation:#4]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldRoundTaxHalfUp()]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldApplyBulkBeforeGoldDiscount()]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldCalculateCompleteOrderQuote()]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldDistinguishCombinedAndSeparateQuantities()]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[method:shouldApplyDiscountsInCorrectOrder()]]
+Description [testClass=edu.testing.quickcart.service.PricingServiceTest, name=[engine:junit-jupiter]/[class:edu.testing.quickcart.service.PricingServiceTest]/[test-template:shouldApplyFreeShippingAtCorrectThreshold(java.lang.String, java.lang.String)]/[test-template-invocation:#2]]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.217 s
+[INFO] Finished at: 2026-11-29T14:06:37-05:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.pitest:pitest-maven:1.17.3:mutationCoverage (default-cli) on project quickcart-testing-project: Execution default-cli of goal org.pitest:pitest-maven:1.17.3:mutationCoverage failed: 31 tests did not pass without mutation when calculating line coverage. Mutation testing requires a green suite.
+[ERROR] See https://pitest.org for more details.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/PluginExecutionException

@@ -1,0 +1,56 @@
+# Provenance of the mutation comparison
+
+Recorded: 2026-11-29T14:31:39-05:00
+
+## Original repository (unchanged by this run)
+$ git rev-parse HEAD
+1ca7509e2e0e5d3c15eea226535d4733247631a6
+$ git branch --show-current
+angelina
+$ git status --porcelain=v1 --untracked-files=all (before this run, evidence/ai condensed)
+ M pom.xml
+?? src/test/java/edu/testing/quickcart/infra/InMemoryInventoryPropertyTest.java
+?? src/test/java/edu/testing/quickcart/service/OrderServicePropertyTest.java
+?? src/test/java/edu/testing/quickcart/service/PricingServicePropertyTest.java
+?? evidence/ai/  (228 untracked files: the Part 7 experiment evidence)
+
+## Uncommitted inputs copied into the corrected copy (SHA-256, identical in original and copy)
+c299af1385395338b6fe2cbd5c67bdc43092dddc4e8009d54d9271836405e4da *pom.xml
+b683e51848517b7251f4ff7fcb57d2cf7c5ceede6d791f95a3b8a5ef07c52d88 *src/test/java/edu/testing/quickcart/infra/InMemoryInventoryPropertyTest.java
+3a4503db946eaf3f127966485d98e376787422ff8a79310b9f9e5adb9c79891f *src/test/java/edu/testing/quickcart/service/OrderServicePropertyTest.java
+c04a9897f206d4d8783ea0ef1fa5b230a807943fae08198dd907d9411f298337 *src/test/java/edu/testing/quickcart/service/PricingServicePropertyTest.java
+28c9fd430ba26fc645e36856af8742161570bff07ea1a8b26f17456c0ef40b28 *evidence/ai/generated-tests/java/edu/testing/quickcart/service/CouponPricingAiTest.java
+28c9fd430ba26fc645e36856af8742161570bff07ea1a8b26f17456c0ef40b28 *evidence/ai/original-output.java.txt
+c4fb4c4feb09b15b40b6334bccfac10657db63fc94b0043b35cc7173b43993bd *.jqwik-database
+
+## Original (buggy) production services (SHA-256, commit 1ca7509)
+b55783fead2b90e52f744350f2b93619cf072f0cc2817e6f1151a58647bae2b0 *src/main/java/edu/testing/quickcart/service/PricingService.java
+fe39859efb4ab243a8c1b83d6bb5a75e45ff1444abce9fe2b1f041f94e340fd0 *src/main/java/edu/testing/quickcart/service/OrderService.java
+
+## Corrected production services in the temporary copy (SHA-256, after corrected-services.patch)
+0c4cda5056db422d15e17c92a7f435906590d0edd31fa9fb9f8701cac83865a0 *src/main/java/edu/testing/quickcart/service/PricingService.java
+d91410ddfd2337860e480283c2b45fa48b05ac2cc525a6b51857778efd1b7bd6 *src/main/java/edu/testing/quickcart/service/OrderService.java
+All other production files were unchanged in the copy.
+
+## Corrected copy
+Created with: git clone <original repo> ; git checkout 1ca7509 ; overlay the uncommitted files above ;
+apply corrected-services.patch. Before the patch, all 310 working-tree files (excluding .git and target)
+had the same SHA-256 as the original working tree.
+
+## Tool versions
+$ java -version
+java version "23.0.2" 2025-01-21
+Java(TM) SE Runtime Environment (build 23.0.2+7-58)
+Java HotSpot(TM) 64-Bit Server VM (build 23.0.2+7-58, mixed mode, sharing)
+$ mvn -v
+Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)
+Maven home: C:\Program Files\Apache\Maven\apache-maven-3.9.9
+Java version: 23.0.2, vendor: Oracle Corporation, runtime: C:\Program Files\Java\jdk-23
+Default locale: en_CA, platform encoding: UTF-8
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+$ git --version
+git version 2.46.1.windows.1
+
+From pom.xml / effective POM: JUnit Jupiter 5.11.4, Mockito 5.15.2, jqwik 1.9.2, JaCoCo 0.8.12,
+pitest-maven 1.17.3, pitest-junit5-plugin 1.2.2, maven-surefire-plugin 3.5.2,
+build-helper-maven-plugin 3.6.0 (ai-experiment profile only).

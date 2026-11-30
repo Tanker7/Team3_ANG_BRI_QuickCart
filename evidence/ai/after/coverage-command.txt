@@ -1,0 +1,2 @@
+mvn clean test -Pai-experiment -Dmaven.test.failure.ignore=true
+exit code: 0

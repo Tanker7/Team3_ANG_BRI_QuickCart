@@ -1,0 +1,2 @@
+mvn clean test
+exit code: 1

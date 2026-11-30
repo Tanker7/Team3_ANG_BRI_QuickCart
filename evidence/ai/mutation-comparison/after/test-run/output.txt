@@ -1,0 +1,303 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< edu.testing:quickcart-testing-project >----------------
+[INFO] Building quickcart-testing-project 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ quickcart-testing-project ---
+[INFO] Deleting C:\Users\8beav\AppData\Local\Temp\claude\f420dc247a89b45d\4518693e-af4f-4485-af0c-3b9c07bf0829\scratchpad\qc-corrected\target
+[INFO] 
+[INFO] --- jacoco:0.8.12:prepare-agent (default) @ quickcart-testing-project ---
+[INFO] argLine set to -javaagent:C:\\Users\\8beav\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.12\\org.jacoco.agent-0.8.12-runtime.jar=destfile=C:\\Users\\8beav\\AppData\\Local\\Temp\\claude\\f420dc247a89b45d\\4518693e-af4f-4485-af0c-3b9c07bf0829\\scratchpad\\qc-corrected\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ quickcart-testing-project ---
+[INFO] skip non existing resourceDirectory C:\Users\8beav\AppData\Local\Temp\claude\f420dc247a89b45d\4518693e-af4f-4485-af0c-3b9c07bf0829\scratchpad\qc-corrected\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ quickcart-testing-project ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 11 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- build-helper:3.6.0:add-test-source (add-ai-experiment-tests) @ quickcart-testing-project ---
+[INFO] Test Source directory: C:\Users\8beav\AppData\Local\Temp\claude\f420dc247a89b45d\4518693e-af4f-4485-af0c-3b9c07bf0829\scratchpad\qc-corrected\evidence\ai\generated-tests\java added.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ quickcart-testing-project ---
+[INFO] skip non existing resourceDirectory C:\Users\8beav\AppData\Local\Temp\claude\f420dc247a89b45d\4518693e-af4f-4485-af0c-3b9c07bf0829\scratchpad\qc-corrected\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ quickcart-testing-project ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 11 source files with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.2:test (default-test) @ quickcart-testing-project ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.testing.quickcart.infra.InMemoryInventoryTest
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.047 s -- in edu.testing.quickcart.infra.InMemoryInventoryTest
+[INFO] Running edu.testing.quickcart.model.CartItemTest
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in edu.testing.quickcart.model.CartItemTest
+[INFO] Running edu.testing.quickcart.model.CouponTest
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.013 s -- in edu.testing.quickcart.model.CouponTest
+[INFO] Running edu.testing.quickcart.model.ProductTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in edu.testing.quickcart.model.ProductTest
+[INFO] Running edu.testing.quickcart.service.CouponPricingAiTest
+[INFO] Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in edu.testing.quickcart.service.CouponPricingAiTest
+[INFO] Running edu.testing.quickcart.service.OrderServiceIntegrationTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.012 s -- in edu.testing.quickcart.service.OrderServiceIntegrationTest
+[INFO] Running edu.testing.quickcart.service.OrderServiceTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.011 s -- in edu.testing.quickcart.service.OrderServiceTest
+[INFO] Running edu.testing.quickcart.service.PricingServiceTest
+[INFO] Tests run: 42, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.116 s -- in edu.testing.quickcart.service.PricingServiceTest
+[INFO] Running edu.testing.quickcart.infra.InMemoryInventoryPropertyTest
+timestamp = 2026-11-29T14:27:40.718191100, InMemoryInventoryPropertyTest:failedReservationPreservesInventory = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 20         | # of all combined edge cases
+edge-cases#tried = 15         | # of edge cases tried in current run
+seed = 2239300546335950706    | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.746086100, InMemoryInventoryPropertyTest:successfulReservationNeverMakesStockNegative = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 11         | # of all combined edge cases
+edge-cases#tried = 11         | # of edge cases tried in current run
+seed = -3700101275756058771   | random seed to reproduce generated values
+
+
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.224 s -- in edu.testing.quickcart.infra.InMemoryInventoryPropertyTest
+[INFO] Running edu.testing.quickcart.service.OrderServicePropertyTest
+timestamp = 2026-11-29T14:27:40.783950500, [OrderServicePropertyTest:declinedPaymentNeverChangesInventory] (100) stock = 
+    all lines in excess          (57) : 57 %
+    some line exactly sufficient (43) : 43 %
+
+timestamp = 2026-11-29T14:27:40.784959500, OrderServicePropertyTest:declinedPaymentNeverChangesInventory = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 80         | # of all combined edge cases
+edge-cases#tried = 23         | # of edge cases tried in current run
+seed = -2473865771258169904   | random seed to reproduce generated values
+
+
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in edu.testing.quickcart.service.OrderServicePropertyTest
+[INFO] Running edu.testing.quickcart.service.PricingServicePropertyTest
+Nov 29, 2026 2:27:40 P.M. net.jqwik.engine.properties.RandomizedShrinkablesGenerator logEdgeCasesOutnumberTriesIfApplicable
+INFO: Edge case generation exceeds number of tries. Stopped after 100 generated cases.
+timestamp = 2026-11-29T14:27:40.813905300, PricingServicePropertyTest:totalEqualsSumOfComponents = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 100        | # of all combined edge cases
+edge-cases#tried = 21         | # of edge cases tried in current run
+seed = -5812041833336210702   | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.827508300, [PricingServicePropertyTest:ontarioTaxIsThirteenPercent] (100) shipping = 
+    charged (60) : 60 %
+    free    (40) : 40 %
+
+timestamp = 2026-11-29T14:27:40.827508300, PricingServicePropertyTest:ontarioTaxIsThirteenPercent = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 32         | # of all combined edge cases
+edge-cases#tried = 24         | # of edge cases tried in current run
+seed = -1056507995459671564   | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.834060600, PricingServicePropertyTest:bulkDiscountDoesNotApplyBelowQuantityTen = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 16         | # of all combined edge cases
+edge-cases#tried = 12         | # of edge cases tried in current run
+seed = 3646809531289379443    | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.849365100, [PricingServicePropertyTest:taxIncludesShipping] (100) shipping = 
+    charged (69) : 69 %
+    free    (31) : 31 %
+
+timestamp = 2026-11-29T14:27:40.850370100, PricingServicePropertyTest:taxIncludesShipping = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 64         | # of all combined edge cases
+edge-cases#tried = 16         | # of edge cases tried in current run
+seed = 3419655872144039874    | random seed to reproduce generated values
+
+
+Nov 29, 2026 2:27:40 P.M. net.jqwik.engine.properties.RandomizedShrinkablesGenerator logEdgeCasesOutnumberTriesIfApplicable
+INFO: Edge case generation exceeds number of tries. Stopped after 100 generated cases.
+timestamp = 2026-11-29T14:27:40.859456600, [PricingServicePropertyTest:merchandiseIsNeverNegative] (100) coupon = 
+    eligible, clamped     (37) : 37 %
+    not eligible          (36) : 36 %
+    eligible, not clamped (27) : 27 %
+
+timestamp = 2026-11-29T14:27:40.860003300, PricingServicePropertyTest:merchandiseIsNeverNegative = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 100        | # of all combined edge cases
+edge-cases#tried = 12         | # of edge cases tried in current run
+seed = 2742050053966435854    | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.863584100, PricingServicePropertyTest:bulkDiscountAppliesAtQuantityTenOrMore = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 16         | # of all combined edge cases
+edge-cases#tried = 9          | # of edge cases tried in current run
+seed = 2499239099845860859    | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.868107600, [PricingServicePropertyTest:albertaTaxIsFivePercent] (100) shipping = 
+    charged (67) : 67 %
+    free    (33) : 33 %
+
+timestamp = 2026-11-29T14:27:40.868107600, PricingServicePropertyTest:albertaTaxIsFivePercent = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 32         | # of all combined edge cases
+edge-cases#tried = 23         | # of edge cases tried in current run
+seed = -8028408972504855322   | random seed to reproduce generated values
+
+
+Nov 29, 2026 2:27:40 P.M. net.jqwik.engine.properties.RandomizedShrinkablesGenerator logEdgeCasesOutnumberTriesIfApplicable
+INFO: Edge case generation exceeds number of tries. Stopped after 100 generated cases.
+timestamp = 2026-11-29T14:27:40.883446200, [PricingServicePropertyTest:couponStartAndEndDatesAreInclusive] (100) validity period = 
+    same day      (53) : 53 %
+    multiple days (47) : 47 %
+
+timestamp = 2026-11-29T14:27:40.884509900, PricingServicePropertyTest:couponStartAndEndDatesAreInclusive = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 100        | # of all combined edge cases
+edge-cases#tried = 20         | # of edge cases tried in current run
+seed = -5174812100354573598   | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.890138200, PricingServicePropertyTest:goldDiscountAppliesAfterBulkDiscount = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 24         | # of all combined edge cases
+edge-cases#tried = 15         | # of edge cases tried in current run
+seed = -5038778997250148292   | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.896238800, [PricingServicePropertyTest:britishColumbiaTaxIsTwelvePercent] (100) shipping = 
+    charged (57) : 57 %
+    free    (43) : 43 %
+
+timestamp = 2026-11-29T14:27:40.896238800, PricingServicePropertyTest:britishColumbiaTaxIsTwelvePercent = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 32         | # of all combined edge cases
+edge-cases#tried = 26         | # of edge cases tried in current run
+seed = 6873334023261104163    | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.902978500, PricingServicePropertyTest:merchandiseOfOneHundredOrMoreShipsFree = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 24         | # of all combined edge cases
+edge-cases#tried = 20         | # of edge cases tried in current run
+seed = -1835340372534262623   | random seed to reproduce generated values
+
+
+timestamp = 2026-11-29T14:27:40.909175800, PricingServicePropertyTest:merchandiseBelowOneHundredPaysStandardShipping = 
+                              |-----------------------jqwik-----------------------
+tries = 100                   | # of calls to property
+checks = 100                  | # of not rejected calls
+generation = RANDOMIZED       | parameters are randomly generated
+after-failure = SAMPLE_FIRST  | try previously failed sample, then previous seed
+when-fixed-seed = ALLOW       | fixing the random seed is allowed
+edge-cases#mode = MIXIN       | edge cases are mixed in
+edge-cases#total = 24         | # of all combined edge cases
+edge-cases#tried = 13         | # of edge cases tried in current run
+seed = 3088931643260381065    | random seed to reproduce generated values
+
+
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.124 s -- in edu.testing.quickcart.service.PricingServicePropertyTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 119, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.12:report (report) @ quickcart-testing-project ---
+[INFO] Loading execution data file C:\Users\8beav\AppData\Local\Temp\claude\f420dc247a89b45d\4518693e-af4f-4485-af0c-3b9c07bf0829\scratchpad\qc-corrected\target\jacoco.exec
+[INFO] Analyzed bundle 'quickcart-testing-project' with 10 classes
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.759 s
+[INFO] Finished at: 2026-11-29T14:27:41-05:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,2 @@
+mvn clean test -Pai-experiment -Dtest=CouponPricingAiTest -Dai.coverage.dir=${project.basedir}/evidence/ai/original-run/coverage
+exit code: 1
