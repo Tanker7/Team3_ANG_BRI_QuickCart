@@ -90,7 +90,7 @@ corrected code**, so the source shown inside them differs from `src/main/java`.
 To reproduce, work in a **separate copy** so the original production code stays untouched:
 
 ```
-git clone <this-repo> quickcart-corrected
+git clone https://github.com/Tanker7/quickcart-testing quickcart-corrected
 cd quickcart-corrected
 git apply evidence/ai/mutation-comparison/corrected-services.patch
 mvn clean test-compile org.pitest:pitest-maven:mutationCoverage
