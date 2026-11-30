@@ -2,9 +2,9 @@
 
 > **This is an additional AI review, not independent human verification.** It was written on
 > 2026-11-29 by Claude Code (`claude-opus-5-5`), the same tool that generated
-> `CouponPricingAiTest` and wrote `evaluation.md`. It re-derives values by hand from
+> `CouponPricingAiTest` and wrote `self-evaluation.md`. It re-derives values by hand from
 > `PROJECT_SPECIFICATION.md` and re-reads the baseline tests. It does not replace the team's own
-> review (`evaluation.md` §4), which is still outstanding.
+> review, which is in `human-evaluation.md`.
 
 Sources: `generated-tests/java/edu/testing/quickcart/service/CouponPricingAiTest.java` (identical to
 `original-output.java.txt`, SHA-256 `28c9fd43…0b28`); `src/test/java/edu/testing/quickcart/service/PricingServiceTest.java`
@@ -14,7 +14,7 @@ No tests, production code or earlier evidence were changed.
 
 ## 1. Which tests are 8, 12, 13 and 15
 
-The numbering in `evaluation.md` §3 was checked against the source, not assumed. It matches
+The numbering in `self-evaluation.md` §3 was checked against the source, not assumed. It matches
 source order (methods 1–15 at lines 63–192), and each name in the §3 table matches the method at
 that position.
 
@@ -112,7 +112,7 @@ Assertions: 100.00 / 0.00 / 13.00 / 113.00. **All four match.**
   Under the before-coupon reading, those would ship free with tax 12.35 and total 107.35. This is a
   spec ambiguity for the team to settle, not an error in these four tests.
 - **Zero merchandise still pays shipping** (test 13). This follows directly from P6, but it is an
-  interpretation the team should confirm (`evaluation.md` §4 already lists it).
+  interpretation the team should confirm (`self-evaluation.md` §4 already lists it).
 
 ## 3. Checking the evaluation's claims
 
@@ -150,7 +150,7 @@ P11), so this adds no new behaviour.
 
 **Disagreement: test 3 is missing from the list.** `couponAppliesOnStartDate` ($60.00, coupon
 $5.00 starting on the order date) mirrors `PST` TC_PS_24 (2026-11-01, the start date → 55.00)
-exactly, just as test 4 mirrors TC_PS_26. `evaluation.md` §3 itself marks test 3 "Yes: TC_PS_24",
+exactly, just as test 4 mirrors TC_PS_26. `self-evaluation.md` §3 itself marks test 3 "Yes: TC_PS_24",
 but §4 and §8 then leave it out. The §6 count is also inconsistent: "4 partly new (5, 9, 11 …; 13)"
 counts test 13 twice. The 15 tests break down as 9 redundant (1, 2, 3, 4, 6, 7, 10, 12, 14),
 2 fully new (8, 15), 3 partly covered (5, 9, 11), and 1 mostly covered with new tax/total
@@ -177,7 +177,7 @@ The AI tests also assert shipping, tax and total, which is why they are only par
 
 ### 3d. Do two defects cancel in test 15's tax? **Confirmed. The wording is accurate.**
 
-Defects, as listed in `evaluation.md` §2: D3 is `PricingService.java:40–41` (`> 100` instead
+Defects, as listed in `self-evaluation.md` §2: D3 is `PricingService.java:40–41` (`> 100` instead
 of `>= 100`; §2 cites line 41, where the comparison's continuation and comment are), and D4 is
 `PricingService.java:44` (tax on merchandise only). Same input as test 15:
 
@@ -192,7 +192,7 @@ The recorded production result (`original-run/…CouponPricingAiTest.txt`) is sh
 total 121.99, and the tax assertion passes. That matches the production row. D3 wrongly adds
 $8.99 shipping, and D4 leaves that shipping out of the tax base, so the tax lands on the correct
 13.00. To be precise: D4 on its own makes no difference here, because correct shipping is zero.
-The tax passes because D4 hides D3's effect on tax. This is what `evaluation.md` §3 and §8 say.
+The tax passes because D4 hides D3's effect on tax. This is what `self-evaluation.md` §3 and §8 say.
 No change needed.
 
 ### Other observations (no change made)
@@ -200,11 +200,11 @@ No change needed.
 - Recorded production outputs for the four tests all match a hand calculation of the defective
   code. Test 8: 52.00 gets no bulk (D1) → coupon applies → 42.00, tax 5.46, total 56.45. Test 12:
   100.00 → GOLD 90.00 → 80.00, tax 10.40, total 99.39. Test 13: tax 0.00, total 8.99. Test 15: as
-  above. They also match the defect attributions in `evaluation.md` §3.
+  above. They also match the defect attributions in `self-evaluation.md` §3.
 - The §3 entry for test 10 says "identical cart". The cart is identical, but the coupon amount
   differs ($10 vs $5). Since both are ineligible, this doesn't affect the redundancy claim.
 
-## 4. Changes made to `evaluation.md`
+## 4. Changes made to `self-evaluation.md`
 
 Only the incorrect claim from §3b was corrected:
 
@@ -217,7 +217,7 @@ Only the incorrect claim from §3b was corrected:
    duplicate of test 12's cart. Reason: same as item 1. TC_OSI_06 is cited because "already
    checks" should name every baseline test that checks it.
 
-All other findings in `evaluation.md` were confirmed and left as they were. `repairs.md`,
+All other findings in `self-evaluation.md` were confirmed and left as they were. `repairs.md`,
 the original output, the tests and the production code were not touched.
 
 ## 5. Still for the team to review

@@ -1,10 +1,13 @@
-# Part 7 — AI-assisted testing experiment: evaluation
+# Part 7 — AI-assisted testing experiment: self-evaluation
 
-> **Who wrote this?** Everything below except §4 was written by the AI tool that also generated the
+> **Team evaluation:** the team's own written evaluation of these findings is in
+> `human-evaluation.md`. This file is the AI tool's self-evaluation, kept as it was written.
+
+> **Who wrote this?** Everything below was written by the AI tool that also generated the
 > tests (Claude Code, model `claude-opus-5-5`). It is a **self-evaluation** backed by automated
-> checks (Maven runs, an independent spec calculator, JaCoCo, PIT). **No independent human review has
-> been done yet.** §4 is the checklist the team must complete. Until then, no statement here should
-> be cited as human-verified.
+> checks (Maven runs, an independent spec calculator, JaCoCo, PIT). The team has since carried out its
+> own human review of these findings; see **`human-evaluation.md`**. §4 is the checklist the AI
+> proposed for that review.
 >
 > **Update (2026-11-29, later session):** the PIT before/after comparison, earlier recorded as
 > unavailable, was completed on a **temporarily corrected copy** of QuickCart, at the team's request.
@@ -44,7 +47,7 @@
 | Plain suite: `mvn clean test` | exit 1; **104 tests, 31 failures**, 0 errors (`test-output.txt`, `failing-tests.txt`) |
 | Coverage run: `mvn clean test -Dmaven.test.failure.ignore=true` | exit 0; 104 tests, **32 failures**. The extra failure is property P6 in `PricingServicePropertyTest`, which only fails on some random seeds. |
 | JaCoCo (current) | instructions 522/522, branches 52/52, lines 80/80 = **100%** (`coverage/jacoco.csv`) |
-| JaCoCo (committed report) | also 100%. Line totals differ slightly (`PricingService` 37 vs 36 lines, `OrderService` 17 vs 15), probably because it was built by another compiler. Preserved in `committed-reports/coverage`. |
+| JaCoCo (committed report) | also 100%. Line totals differ slightly (`PricingService` 37 vs 36 lines, `OrderService` 17 vs 15), because it was generated from a temporarily corrected copy of the services (the report's embedded source shows the corrected code). Preserved in `committed-reports/coverage`. |
 | PIT | **No baseline report.** Both attempts were unsuccessful because PIT requires a green suite (`PIT-ATTEMPTS.md`). |
 | PIT (committed report) | 31 mutants, 30 killed. It was made by an unrecorded procedure, so it is preserved in `committed-reports/mutation` but **not used** as a baseline. |
 
@@ -97,7 +100,7 @@ Test 15's **tax** assertion passes only because two defects cancel out. Producti
 shipping when it shouldn't (D3), but then leaves shipping out of the tax (D4), which lands on the
 correct 13.00.
 
-## 4. Human-review checklist (for the team, not yet done)
+## 4. Human-review checklist (proposed for the team; the team's review is in `human-evaluation.md`)
 
 - [ ] Recalculate by hand at least tests 8, 12, 13 and 15 from `PROJECT_SPECIFICATION.md`, and spot-check the others.
 - [ ] Confirm the reading that coupon eligibility uses merchandise *after* bulk and GOLD discounts but *before* the coupon (spec Pricing §4).

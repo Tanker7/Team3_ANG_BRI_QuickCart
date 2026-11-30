@@ -20,4 +20,4 @@
   
   The full `PricingServiceTest.java` was read only after generation, for the comparison.
 - **The seeded defects were visible to the generator.** `PricingService.java` contains comments like `// seeded boundary defect` and `// seeded inclusivity defect`, and the model had already found these defects in Part 6. When the generated tests reveal those defects, that is weak evidence of independent test design.
-- **The same model generated and evaluated the tests.** All critique in `evaluation.md` is the model's self-evaluation plus automated checks. None of it is independent human review.
+- **The same model generated and evaluated the tests.** All critique in `self-evaluation.md` is the model's self-evaluation plus automated checks. None of it is independent human review; the team's own human review is in `human-evaluation.md`.

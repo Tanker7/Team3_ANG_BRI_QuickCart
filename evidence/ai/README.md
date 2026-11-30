@@ -2,8 +2,8 @@
 
 A controlled experiment on AI-generated JUnit tests for `PricingService`: coupon eligibility,
 inclusive coupon dates, and interactions with bulk/GOLD discounts and shipping. Start with
-`evaluation.md`. It is the generating tool's self-evaluation; the team's human review checklist
-is in its §4.
+`human-evaluation.md`, the team's summary of the findings. `self-evaluation.md` is the generating
+tool's own, more detailed self-evaluation; its §4 holds the human-review checklist.
 
 ## Artifacts
 
@@ -16,7 +16,8 @@ is in its §4.
 | `generated-tests/java/edu/testing/quickcart/service/CouponPricingAiTest.java` | The executable copy (identical to the original; no repair) |
 | `repairs.md` | Why no repair was made |
 | `calculation-review.md` | Additional **AI** review (not human verification): hand recalculation of tests 8, 12, 13, 15 and a re-check of the redundancy/coverage claims |
-| `evaluation.md` | Findings, before/after comparison, limitations |
+| `human-evaluation.md` | The team's evaluation of the experiment findings |
+| `self-evaluation.md` | The AI tool's self-evaluation: findings, before/after comparison, limitations |
 | `baseline/git-state.txt`, `baseline/versions.txt` | Commit, working-tree changes, Java/Maven/tool versions |
 | `baseline/test-*.txt`, `baseline/failing-tests.txt`, `baseline/surefire-reports/` | Baseline suite run |
 | `baseline/coverage-*.txt`, `baseline/coverage/` | Baseline JaCoCo run and report |

@@ -14,7 +14,7 @@
   and does not call `PricingService`. Every intermediate amount is a whole number of cents, so
   no rounding-order assumption is involved.
 - **Failures:** all 15 tests fail, and every failing assertion traces to one of four seeded
-  production defects (see `evaluation.md`). Changing expectations to match the production
+  production defects (see `self-evaluation.md`). Changing expectations to match the production
   output would make correct tests wrong, which the experiment rules forbid.
 
 ## Weaknesses recorded but deliberately not "repaired"
@@ -25,6 +25,6 @@
    (a coupon regression would be hidden among tax failures), but the assertions are correct.
    Removing them would weaken the tests, so they were kept.
 2. **Several tests duplicate behaviour already in `PricingServiceTest`** (see the comparison in
-   `evaluation.md`). Removing them is a team decision, not a correctness repair.
-3. **Missing cases** (listed in `evaluation.md`) were not added. Adding new tests would make this
+   `self-evaluation.md`). Removing them is a team decision, not a correctness repair.
+3. **Missing cases** (listed in `self-evaluation.md`) were not added. Adding new tests would make this
    a second, human-directed generation rather than a repair of the AI output.

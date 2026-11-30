@@ -21,6 +21,6 @@ so it could not support a PricingService comparison.
 
 The PricingService before/after PIT comparison is **unavailable**. The committed report in
 `evidence/mutation/` (31 mutants, 30 killed) was produced before this experiment by an unrecorded
-procedure; since a default PIT run cannot complete on this suite, it must have used some
-failing-test policy that is not documented. It is preserved but is not used as a before/after
+procedure. Its embedded source shows it was generated from a temporarily corrected copy of the
+services, which is why PIT could complete. It is preserved but is not used as a before/after
 baseline.

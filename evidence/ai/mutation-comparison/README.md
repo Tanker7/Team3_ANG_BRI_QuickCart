@@ -181,5 +181,5 @@ an earlier report from mixing into the new one.
 - The committed `evidence/mutation` report (also 31 mutants, 30 killed, survivor at
   `PricingService` line 37) came from the partner's earlier, unrecorded temporary correction. Its
   per-line listing differs from this run. It is preserved, but it is not used in this comparison.
-- The same AI tool that wrote the tests ran this analysis and wrote this document. The team has
-  not yet reviewed it (`../evaluation.md` §4).
+- The same AI tool that wrote the tests ran this analysis and wrote this document. The team's
+  review of these results is in `../human-evaluation.md`.
